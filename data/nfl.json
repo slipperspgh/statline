@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T12:49+00:00",
+ "updated": "2026-11-29T12:50+00:00",
  "season": 2026,
  "week": 12,
  "games": [
@@ -517,6 +517,18 @@
       "DT",
       "Out",
       "illness"
+     ],
+     [
+      "Elijah Campbell",
+      "S",
+      "Out",
+      "hamstring"
+     ],
+     [
+      "Andru Phillips",
+      "CB",
+      "Questionable",
+      "neck"
      ]
     ],
     "home": [
@@ -537,12 +549,6 @@
       "TE",
       "Questionable",
       "knee"
-     ],
-     [
-      "Cam Taylor-Britt",
-      "CB",
-      "Questionable",
-      "groin"
      ],
      [
       "Will Mallory",
@@ -929,7 +935,7 @@
      [
       "David Onyemata",
       "DT",
-      "Questionable",
+      "Out",
       "abdomen"
      ],
      [
@@ -2099,12 +2105,6 @@
       "hamstring"
      ],
      [
-      "Raheim Sanders",
-      "RB",
-      "Questionable",
-      "hip"
-     ],
-     [
       "Denzel Boston",
       "WR",
       "Questionable",
@@ -2269,8 +2269,82 @@
     ]
    },
    "injuries": {
-    "away": [],
-    "home": []
+    "away": [
+     [
+      "Bobby Okereke",
+      "LB",
+      "Out",
+      "foot"
+     ],
+     [
+      "Feleipe Franks",
+      "TE",
+      "Questionable",
+      "wrist"
+     ],
+     [
+      "Patrick Jones II",
+      "LB",
+      "Out",
+      "ankle"
+     ],
+     [
+      "Thomas Incoom",
+      "LB",
+      "Questionable",
+      "calf"
+     ],
+     [
+      "Jonathon Brooks",
+      "RB",
+      "Questionable",
+      "groin"
+     ]
+    ],
+    "home": [
+     [
+      "Christian Rozeboom",
+      "LB",
+      "Questionable",
+      "finger"
+     ],
+     [
+      "Antoine Winfield Jr.",
+      "S",
+      "Out",
+      "ankle"
+     ],
+     [
+      "SirVocea Dennis",
+      "LB",
+      "Questionable",
+      "back"
+     ],
+     [
+      "Josh Hayes",
+      "CB",
+      "Out",
+      "knee"
+     ],
+     [
+      "Jalen McMillan",
+      "WR",
+      "Questionable",
+      "knee"
+     ],
+     [
+      "Elijah Simmons",
+      "DT",
+      "Questionable",
+      "concussion"
+     ],
+     [
+      "Benjamin Morrison",
+      "CB",
+      "Out",
+      "hamstring"
+     ]
+    ]
    },
    "series": {
     "summary": "CAR won 1 of the last 3",
