@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T13:56+00:00",
+ "updated": "2026-12-03T14:32+00:00",
  "season": 2026,
  "week": 13,
  "games": [
@@ -114,8 +114,52 @@
     ]
    },
    "injuries": {
-    "away": [],
-    "home": []
+    "away": [
+     [
+      "Jaylon Moore",
+      "T",
+      "Out",
+      "ankle"
+     ],
+     [
+      "Trey Smith",
+      "G",
+      "Out",
+      "ankle"
+     ],
+     [
+      "Joshua Ezeudu",
+      "G",
+      "Questionable",
+      "foot"
+     ],
+     [
+      "Jalen Royals",
+      "WR",
+      "Out",
+      "ankle"
+     ],
+     [
+      "Omarr Norman-Lott",
+      "DT",
+      "Out",
+      "not injury related - personal matter"
+     ],
+     [
+      "Peter Woods",
+      "DT",
+      "Questionable",
+      "neck"
+     ]
+    ],
+    "home": [
+     [
+      "Coleman Shelton",
+      "C",
+      "Out",
+      "hamstring"
+     ]
+    ]
    },
    "series": {
     "summary": "No recent meetings",
