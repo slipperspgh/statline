@@ -1,181 +1,8 @@
 {
- "updated": "2026-12-03T14:32+00:00",
+ "updated": "2026-12-04T08:52+00:00",
  "season": 2026,
  "week": 13,
  "games": [
-  {
-   "away": "KC",
-   "home": "LA",
-   "when": "Thursday 20:15",
-   "defense": {
-    "away": [
-     [
-      "Passing yards allowed to QBs",
-      "207.8/game",
-      27
-     ],
-     [
-      "Passing touchdowns allowed to QBs",
-      "0.7/game",
-      32
-     ],
-     [
-      "Rushing yards allowed to RBs",
-      "76.5/game",
-      26
-     ],
-     [
-      "Touchdowns allowed to RBs",
-      "0.6/game",
-      26
-     ],
-     [
-      "Targets allowed to WRs",
-      "17.6/game",
-      21
-     ],
-     [
-      "Catches allowed to WRs",
-      "9.3/game",
-      30
-     ],
-     [
-      "Receiving yards allowed to WRs",
-      "113.1/game",
-      30
-     ],
-     [
-      "Touchdowns allowed to WRs",
-      "0.3/game",
-      32
-     ],
-     [
-      "Receiving yards allowed to TEs",
-      "59.9/game",
-      9
-     ],
-     [
-      "Touchdowns allowed to TEs",
-      "0.5/game",
-      13
-     ]
-    ],
-    "home": [
-     [
-      "Passing yards allowed to QBs",
-      "197.7/game",
-      30
-     ],
-     [
-      "Passing touchdowns allowed to QBs",
-      "1.1/game",
-      26
-     ],
-     [
-      "Rushing yards allowed to RBs",
-      "68.5/game",
-      30
-     ],
-     [
-      "Touchdowns allowed to RBs",
-      "0.3/game",
-      32
-     ],
-     [
-      "Targets allowed to WRs",
-      "15.2/game",
-      31
-     ],
-     [
-      "Catches allowed to WRs",
-      "8.6/game",
-      32
-     ],
-     [
-      "Receiving yards allowed to WRs",
-      "112.7/game",
-      31
-     ],
-     [
-      "Touchdowns allowed to WRs",
-      "0.9/game",
-      13
-     ],
-     [
-      "Receiving yards allowed to TEs",
-      "45.0/game",
-      24
-     ],
-     [
-      "Touchdowns allowed to TEs",
-      "0.1/game",
-      29
-     ]
-    ]
-   },
-   "injuries": {
-    "away": [
-     [
-      "Jaylon Moore",
-      "T",
-      "Out",
-      "ankle"
-     ],
-     [
-      "Trey Smith",
-      "G",
-      "Out",
-      "ankle"
-     ],
-     [
-      "Joshua Ezeudu",
-      "G",
-      "Questionable",
-      "foot"
-     ],
-     [
-      "Jalen Royals",
-      "WR",
-      "Out",
-      "ankle"
-     ],
-     [
-      "Omarr Norman-Lott",
-      "DT",
-      "Out",
-      "not injury related - personal matter"
-     ],
-     [
-      "Peter Woods",
-      "DT",
-      "Questionable",
-      "neck"
-     ]
-    ],
-    "home": [
-     [
-      "Coleman Shelton",
-      "C",
-      "Out",
-      "hamstring"
-     ]
-    ]
-   },
-   "series": {
-    "summary": "No recent meetings",
-    "meetings": []
-   },
-   "history": {
-    "away": [
-     [
-      "Kenneth Walker III",
-      "3 games",
-      "83 rush yds/game"
-     ]
-    ],
-    "home": []
-   }
-  },
   {
    "away": "DET",
    "home": "ATL",
@@ -282,7 +109,7 @@
      [
       "Touchdowns allowed to TEs",
       "0.5/game",
-      13
+      14
      ]
     ]
    },
@@ -358,7 +185,7 @@
      [
       "Touchdowns allowed to TEs",
       "0.5/game",
-      13
+      14
      ]
     ],
     "home": [
@@ -385,7 +212,7 @@
      [
       "Targets allowed to WRs",
       "17.2/game",
-      22
+      21
      ],
      [
       "Catches allowed to WRs",
@@ -693,7 +520,7 @@
      [
       "Targets allowed to WRs",
       "15.9/game",
-      28
+      29
      ],
      [
       "Catches allowed to WRs",
@@ -1269,7 +1096,7 @@
      [
       "Targets allowed to WRs",
       "15.8/game",
-      29
+      30
      ],
      [
       "Catches allowed to WRs",
@@ -1504,7 +1331,7 @@
      [
       "Touchdowns allowed to TEs",
       "0.5/game",
-      13
+      14
      ]
     ],
     "home": [
@@ -1603,7 +1430,7 @@
      [
       "Rushing yards allowed to RBs",
       "77.5/game",
-      25
+      26
      ],
      [
       "Touchdowns allowed to RBs",
@@ -1818,7 +1645,7 @@
      [
       "Passing touchdowns allowed to QBs",
       "1.0/game",
-      29
+      28
      ],
      [
       "Rushing yards allowed to RBs",
@@ -1956,7 +1783,7 @@
      [
       "Passing touchdowns allowed to QBs",
       "1.0/game",
-      29
+      28
      ],
      [
       "Rushing yards allowed to RBs",
@@ -1991,7 +1818,7 @@
      [
       "Receiving yards allowed to TEs",
       "44.2/game",
-      26
+      25
      ],
      [
       "Touchdowns allowed to TEs",
