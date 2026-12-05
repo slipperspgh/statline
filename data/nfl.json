@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T20:21+00:00",
+ "updated": "2026-12-05T19:54+00:00",
  "season": 2026,
  "week": 13,
  "games": [
@@ -114,8 +114,100 @@
     ]
    },
    "injuries": {
-    "away": [],
-    "home": []
+    "away": [
+     [
+      "DJ Wonnum",
+      "DE",
+      "Questionable",
+      "back"
+     ],
+     [
+      "Isiah Pacheco",
+      "RB",
+      "Questionable",
+      "back"
+     ],
+     [
+      "Malcolm Rodriguez",
+      "LB",
+      "Out",
+      "ankle"
+     ],
+     [
+      "Brian Branch",
+      "S",
+      "Questionable",
+      "shoulder"
+     ],
+     [
+      "Ennis Rakestraw Jr.",
+      "CB",
+      "Out",
+      "shoulder"
+     ],
+     [
+      "Tate Ratledge",
+      "G",
+      "Questionable",
+      "knee"
+     ],
+     [
+      "Derrick Moore",
+      "DE",
+      "Questionable",
+      "ankle"
+     ]
+    ],
+    "home": [
+     [
+      "Divine Deablo",
+      "LB",
+      "Doubtful",
+      "hamstring"
+     ],
+     [
+      "Jahan Dotson",
+      "WR",
+      "Out",
+      "hamstring"
+     ],
+     [
+      "Cameron Thomas",
+      "DE",
+      "Questionable",
+      "groin"
+     ],
+     [
+      "DeMarcco Hellams",
+      "S",
+      "Questionable",
+      "foot"
+     ],
+     [
+      "Matthew Bergeron",
+      "G",
+      "Questionable",
+      "back"
+     ],
+     [
+      "Michael Penix Jr.",
+      "QB",
+      "Questionable",
+      "back"
+     ],
+     [
+      "Billy Bowman Jr.",
+      "CB",
+      "Out",
+      "hamstring"
+     ],
+     [
+      "Zachariah Branch",
+      "WR",
+      "Questionable",
+      "hamstring"
+     ]
+    ]
    },
    "series": {
     "summary": "DET won 1 of the last 1",
@@ -242,8 +334,82 @@
     ]
    },
    "injuries": {
-    "away": [],
-    "home": []
+    "away": [
+     [
+      "Patrick Mekari",
+      "G",
+      "Questionable",
+      "back"
+     ],
+     [
+      "Walker Little",
+      "T",
+      "Out",
+      "knee"
+     ],
+     [
+      "Parker Washington",
+      "WR",
+      "Out",
+      "shoulder"
+     ],
+     [
+      "Kaevon Merriweather",
+      "S",
+      "Questionable",
+      "foot"
+     ],
+     [
+      "Brenton Strange",
+      "TE",
+      "Out",
+      "concussion"
+     ],
+     [
+      "Jarrian Jones",
+      "CB",
+      "Out",
+      "knee"
+     ],
+     [
+      "Caleb Ransaw",
+      "S",
+      "Questionable",
+      "hamstring"
+     ],
+     [
+      "Wyatt Milum",
+      "G",
+      "Out",
+      "concussion"
+     ]
+    ],
+    "home": [
+     [
+      "Kyler Gordon",
+      "CB",
+      "Questionable",
+      "shoulder"
+     ],
+     [
+      "Darnell Wright",
+      "T",
+      "Questionable",
+      "calf"
+     ],
+     [
+      "Colston Loveland",
+      "TE",
+      "Out",
+      "knee"
+     ],
+     [
+      "Hayden Large",
+      "TE",
+      "Questionable",
+      "abdomen"
+     ]
+    ]
    },
    "series": {
     "summary": "JAX won 0 of the last 1",
@@ -392,8 +558,52 @@
     ]
    },
    "injuries": {
-    "away": [],
-    "home": []
+    "away": [
+     [
+      "Tee Higgins",
+      "WR",
+      "Questionable",
+      "hamstring"
+     ],
+     [
+      "Joe Burrow",
+      "QB",
+      "Questionable",
+      "ankle"
+     ],
+     [
+      "Demetrius Knight Jr.",
+      "LB",
+      "Questionable",
+      "knee"
+     ]
+    ],
+    "home": [
+     [
+      "Derek Barnett",
+      "DE",
+      "Out",
+      "hamstring"
+     ],
+     [
+      "Malachi Corley",
+      "WR",
+      "Out",
+      "quadricep"
+     ],
+     [
+      "Harold Fannin Jr.",
+      "TE",
+      "Questionable",
+      "concussion"
+     ],
+     [
+      "Denzel Boston",
+      "WR",
+      "Questionable",
+      "quadricep"
+     ]
+    ]
    },
    "series": {
     "summary": "CIN won 2 of the last 3",
@@ -550,8 +760,76 @@
     ]
    },
    "injuries": {
-    "away": [],
-    "home": []
+    "away": [
+     [
+      "Kevin Zeitler",
+      "G",
+      "Questionable",
+      "back"
+     ],
+     [
+      "Jonnu Smith",
+      "TE",
+      "Questionable",
+      "glute"
+     ],
+     [
+      "Zaire Franklin",
+      "LB",
+      "Questionable",
+      "shin"
+     ],
+     [
+      "Keisean Nixon",
+      "CB",
+      "Questionable",
+      "foot"
+     ],
+     [
+      "Josh Jacobs",
+      "RB",
+      "Questionable",
+      "finger"
+     ],
+     [
+      "Jonathan Ford",
+      "DT",
+      "Questionable",
+      "calf"
+     ],
+     [
+      "Christian Watson",
+      "WR",
+      "Questionable",
+      "concussion"
+     ],
+     [
+      "Lukas Van Ness",
+      "LB",
+      "Questionable",
+      "toe"
+     ]
+    ],
+    "home": [
+     [
+      "Martin Emerson",
+      "CB",
+      "Questionable",
+      "shin"
+     ],
+     [
+      "Quincy Riley",
+      "CB",
+      "Questionable",
+      "back"
+     ],
+     [
+      "Tyler Shough",
+      "QB",
+      "Out",
+      "shoulder"
+     ]
+    ]
    },
    "series": {
     "summary": "GB won 2 of the last 2",
@@ -693,8 +971,88 @@
     ]
    },
    "injuries": {
-    "away": [],
-    "home": []
+    "away": [
+     [
+      "Mike Evans",
+      "WR",
+      "Questionable",
+      "achilles"
+     ],
+     [
+      "DeForest Buckner",
+      "DT",
+      "Questionable",
+      "stinger"
+     ],
+     [
+      "Deebo Samuel Sr.",
+      "WR",
+      "Out",
+      "shoulder"
+     ],
+     [
+      "Mac Jones",
+      "QB",
+      "Questionable",
+      "ankle"
+     ],
+     [
+      "Dominick Puni",
+      "G",
+      "Questionable",
+      "knee"
+     ]
+    ],
+    "home": [
+     [
+      "Tavierre Thomas",
+      "S",
+      "Out",
+      "hamstring"
+     ],
+     [
+      "Deonte Banks",
+      "CB",
+      "Questionable",
+      "hamstring"
+     ],
+     [
+      "Malik Nabers",
+      "WR",
+      "Questionable",
+      "heel"
+     ],
+     [
+      "Tyrone Tracy Jr.",
+      "RB",
+      "Doubtful",
+      "hamstring"
+     ],
+     [
+      "Korie Black",
+      "CB",
+      "Questionable",
+      "groin"
+     ],
+     [
+      "Abdul Carter",
+      "LB",
+      "Questionable",
+      "neck"
+     ],
+     [
+      "Cam Skattebo",
+      "RB",
+      "Out",
+      "calf"
+     ],
+     [
+      "Francis Mauigoa",
+      "T",
+      "Questionable",
+      "neck"
+     ]
+    ]
    },
    "series": {
     "summary": "SF won 2 of the last 2",
@@ -836,8 +1194,76 @@
     ]
    },
    "injuries": {
-    "away": [],
-    "home": []
+    "away": [
+     [
+      "Bud Dupree",
+      "DE",
+      "Questionable",
+      "illness"
+     ],
+     [
+      "David Njoku",
+      "TE",
+      "Questionable",
+      "shoulder"
+     ],
+     [
+      "Justin Herbert",
+      "QB",
+      "Questionable",
+      "concussion"
+     ],
+     [
+      "Daiyan Henley",
+      "LB",
+      "Out",
+      "knee"
+     ],
+     [
+      "Derius Davis",
+      "WR",
+      "Out",
+      "concussion"
+     ],
+     [
+      "Tarheeb Still",
+      "CB",
+      "Questionable",
+      "ankle"
+     ],
+     [
+      "Kimani Vidal",
+      "RB",
+      "Out",
+      "knee"
+     ],
+     [
+      "Tre Harris",
+      "WR",
+      "Questionable",
+      "back"
+     ]
+    ],
+    "home": [
+     [
+      "Antoine Winfield Jr.",
+      "S",
+      "Out",
+      "ankle"
+     ],
+     [
+      "Josh Hayes",
+      "CB",
+      "Out",
+      "knee"
+     ],
+     [
+      "Jalen McMillan",
+      "WR",
+      "Questionable",
+      "knee"
+     ]
+    ]
    },
    "series": {
     "summary": "LAC won 0 of the last 1",
@@ -981,8 +1407,94 @@
     ]
    },
    "injuries": {
-    "away": [],
-    "home": []
+    "away": [
+     [
+      "Lucas Patrick",
+      "C",
+      "Questionable",
+      "back"
+     ],
+     [
+      "Amik Robertson",
+      "CB",
+      "Out",
+      "ankle"
+     ],
+     [
+      "Dyami Brown",
+      "WR",
+      "Questionable",
+      "calf"
+     ],
+     [
+      "Luke McCaffrey",
+      "WR",
+      "Out",
+      "neck"
+     ],
+     [
+      "Ale Kaho",
+      "LB",
+      "Out",
+      "hamstring"
+     ],
+     [
+      "Antonio Williams",
+      "WR",
+      "Out",
+      "knee"
+     ]
+    ],
+    "home": [
+     [
+      "John Franklin-Myers",
+      "DE",
+      "Questionable",
+      "back"
+     ],
+     [
+      "Terrell Burgess",
+      "S",
+      "Questionable",
+      "knee"
+     ],
+     [
+      "Dan Moore Jr.",
+      "T",
+      "Out",
+      "biceps"
+     ],
+     [
+      "Alontae Taylor",
+      "CB",
+      "Questionable",
+      "neck"
+     ],
+     [
+      "Chandler Zavala",
+      "G",
+      "Out",
+      "hamstring"
+     ],
+     [
+      "Jackson Slater",
+      "G",
+      "Out",
+      "foot"
+     ],
+     [
+      "Chimere Dike",
+      "WR",
+      "Out",
+      "shoulder"
+     ],
+     [
+      "Fernando Carmona",
+      "G",
+      "Questionable",
+      "ankle"
+     ]
+    ]
    },
    "series": {
     "summary": "WAS won 1 of the last 1",
@@ -1126,8 +1638,88 @@
     ]
    },
    "injuries": {
-    "away": [],
-    "home": []
+    "away": [
+     [
+      "Jonathan Jones",
+      "CB",
+      "Out",
+      "ankle"
+     ],
+     [
+      "Dallas Goedert",
+      "TE",
+      "Out",
+      "shoulder"
+     ],
+     [
+      "Marcus Epps",
+      "S",
+      "Out",
+      "foot"
+     ],
+     [
+      "DeVonta Smith",
+      "WR",
+      "Questionable",
+      "glute"
+     ],
+     [
+      "Tank Bigsby",
+      "RB",
+      "Doubtful",
+      "abdomen"
+     ]
+    ],
+    "home": [
+     [
+      "Zaven Collins",
+      "LB",
+      "Questionable",
+      "hip"
+     ],
+     [
+      "Bam Knight",
+      "RB",
+      "Out",
+      "back"
+     ],
+     [
+      "Jon Gaines II",
+      "G",
+      "Questionable",
+      "ankle"
+     ],
+     [
+      "Eku Leota",
+      "LB",
+      "Questionable",
+      "ribs"
+     ],
+     [
+      "Max Melton",
+      "CB",
+      "Questionable",
+      "foot"
+     ],
+     [
+      "Cody Simon",
+      "LB",
+      "Out",
+      "shoulder"
+     ],
+     [
+      "Jeremiyah Love",
+      "RB",
+      "Out",
+      "ankle"
+     ],
+     [
+      "Carson Beck",
+      "QB",
+      "Out",
+      "back"
+     ]
+    ]
    },
    "series": {
     "summary": "PHI won 0 of the last 1",
@@ -1260,8 +1852,64 @@
     ]
    },
    "injuries": {
-    "away": [],
-    "home": []
+    "away": [
+     [
+      "Bradley Pinion",
+      "P",
+      "Out",
+      "groin"
+     ],
+     [
+      "Aaron Brewer",
+      "C",
+      "Questionable",
+      "shoulder"
+     ],
+     [
+      "Austin Jackson",
+      "T",
+      "Out",
+      "elbow"
+     ],
+     [
+      "Willie Gay Jr.",
+      "LB",
+      "Questionable",
+      "neck"
+     ],
+     [
+      "Zayne Anderson",
+      "S",
+      "Questionable",
+      "neck"
+     ],
+     [
+      "Jared Wayne",
+      "WR",
+      "Out",
+      "quadricep"
+     ],
+     [
+      "Julius Brents",
+      "CB",
+      "Questionable",
+      "neck"
+     ]
+    ],
+    "home": [
+     [
+      "Caleb Lohner",
+      "TE",
+      "Out",
+      "foot"
+     ],
+     [
+      "RJ Harvey",
+      "RB",
+      "Questionable",
+      "knee"
+     ]
+    ]
    },
    "series": {
     "summary": "MIA won 1 of the last 1",
@@ -1388,8 +2036,64 @@
     ]
    },
    "injuries": {
-    "away": [],
-    "home": []
+    "away": [
+     [
+      "Bobby Okereke",
+      "LB",
+      "Questionable",
+      "foot"
+     ],
+     [
+      "Feleipe Franks",
+      "TE",
+      "Questionable",
+      "wrist"
+     ],
+     [
+      "Rasheed Walker",
+      "T",
+      "Questionable",
+      "groin"
+     ],
+     [
+      "Monroe Freeling",
+      "T",
+      "Questionable",
+      "knee"
+     ]
+    ],
+    "home": [
+     [
+      "Blake Cashman",
+      "LB",
+      "Out",
+      "back"
+     ],
+     [
+      "Isaiah Rodgers",
+      "CB",
+      "Out",
+      "thigh"
+     ],
+     [
+      "Christian Darrisaw",
+      "T",
+      "Questionable",
+      "shoulder"
+     ],
+     [
+      "Jordan Addison",
+      "WR",
+      "Questionable",
+      "thumb"
+     ],
+     [
+      "Myles Price",
+      "WR",
+      "Questionable",
+      "groin"
+     ]
+    ]
    },
    "series": {
     "summary": "CAR won 0 of the last 1",
@@ -1522,8 +2226,70 @@
     ]
    },
    "injuries": {
-    "away": [],
-    "home": []
+    "away": [
+     [
+      "Christian Benford",
+      "CB",
+      "Questionable",
+      "groin"
+     ],
+     [
+      "T.J. Sanders",
+      "DE",
+      "Questionable",
+      "shoulder"
+     ]
+    ],
+    "home": [
+     [
+      "Carlton Davis III",
+      "CB",
+      "Out",
+      "knee"
+     ],
+     [
+      "Christian Elliss",
+      "LB",
+      "Questionable",
+      "foot"
+     ],
+     [
+      "Alijah Vera-Tucker",
+      "G",
+      "Questionable",
+      "hamstring"
+     ],
+     [
+      "Christian Barmore",
+      "DT",
+      "Out",
+      "knee"
+     ],
+     [
+      "Romeo Doubs",
+      "WR",
+      "Questionable",
+      "shoulder"
+     ],
+     [
+      "Charles Woods",
+      "CB",
+      "Questionable",
+      "ankle"
+     ],
+     [
+      "Drake Maye",
+      "QB",
+      "Out",
+      "fibula"
+     ],
+     [
+      "Jared Wilson",
+      "C",
+      "Questionable",
+      "elbow"
+     ]
+    ]
    },
    "series": {
     "summary": "BUF won 1 of the last 3",
@@ -1690,8 +2456,82 @@
     ]
    },
    "injuries": {
-    "away": [],
-    "home": []
+    "away": [
+     [
+      "Danielle Hunter",
+      "DE",
+      "Out",
+      "hamstring"
+     ],
+     [
+      "Jake Hansen",
+      "LB",
+      "Out",
+      "back"
+     ],
+     [
+      "Jacob Hummel",
+      "LB",
+      "Out",
+      "abdomen"
+     ],
+     [
+      "Nikko Remigio",
+      "WR",
+      "Out",
+      "concussion"
+     ],
+     [
+      "Kayshon Boutte",
+      "WR",
+      "Out",
+      "hip"
+     ],
+     [
+      "Tank Dell",
+      "WR",
+      "Questionable",
+      "shoulder"
+     ],
+     [
+      "Marvin Harrison Jr.",
+      "WR",
+      "Questionable",
+      "hamstring"
+     ]
+    ],
+    "home": [
+     [
+      "Michael Pittman",
+      "WR",
+      "Questionable",
+      "foot"
+     ],
+     [
+      "Brandin Echols",
+      "CB",
+      "Out",
+      "quadricep"
+     ],
+     [
+      "Pat Freiermuth",
+      "TE",
+      "Questionable",
+      "illness"
+     ],
+     [
+      "Jack Sawyer",
+      "LB",
+      "Out",
+      "knee"
+     ],
+     [
+      "Gennings Dunker",
+      "G",
+      "Questionable",
+      "knee"
+     ]
+    ]
    },
    "series": {
     "summary": "HOU won 2 of the last 2",
