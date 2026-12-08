@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T04:49+00:00",
+ "updated": "2026-12-08T23:09+00:00",
  "season": 2026,
  "week": 14,
  "games": [
@@ -32,7 +32,7 @@
      [
       "Targets allowed to WRs",
       "16.4/game",
-      25
+      26
      ],
      [
       "Catches allowed to WRs",
@@ -79,7 +79,7 @@
      [
       "Touchdowns allowed to RBs",
       "0.8/game",
-      16
+      15
      ],
      [
       "Targets allowed to WRs",
@@ -89,7 +89,7 @@
      [
       "Catches allowed to WRs",
       "12.2/game",
-      10
+      9
      ],
      [
       "Receiving yards allowed to WRs",
@@ -109,7 +109,7 @@
      [
       "Touchdowns allowed to TEs",
       "0.2/game",
-      27
+      26
      ]
     ]
    },
@@ -223,7 +223,7 @@
      [
       "Receiving yards allowed to WRs",
       "169.2/game",
-      6
+      5
      ],
      [
       "Touchdowns allowed to WRs",
@@ -316,7 +316,7 @@
      [
       "Targets allowed to WRs",
       "16.3/game",
-      26
+      27
      ],
      [
       "Catches allowed to WRs",
@@ -358,7 +358,7 @@
      [
       "Rushing yards allowed to RBs",
       "110.5/game",
-      4
+      5
      ],
      [
       "Touchdowns allowed to RBs",
@@ -484,7 +484,7 @@
      [
       "Targets allowed to WRs",
       "18.4/game",
-      15
+      14
      ],
      [
       "Catches allowed to WRs",
@@ -654,7 +654,7 @@
      [
       "Touchdowns allowed to RBs",
       "0.8/game",
-      16
+      15
      ],
      [
       "Targets allowed to WRs",
@@ -664,7 +664,7 @@
      [
       "Catches allowed to WRs",
       "12.6/game",
-      6
+      5
      ],
      [
       "Receiving yards allowed to WRs",
@@ -777,7 +777,7 @@
      [
       "Receiving yards allowed to TEs",
       "45.8/game",
-      24
+      23
      ],
      [
       "Touchdowns allowed to TEs",
@@ -928,7 +928,7 @@
      [
       "Rushing yards allowed to RBs",
       "112.3/game",
-      3
+      4
      ],
      [
       "Touchdowns allowed to RBs",
@@ -1044,7 +1044,7 @@
      [
       "Touchdowns allowed to RBs",
       "0.8/game",
-      16
+      15
      ],
      [
       "Targets allowed to WRs",
@@ -1091,12 +1091,12 @@
      [
       "Rushing yards allowed to RBs",
       "109.1/game",
-      5
+      6
      ],
      [
       "Touchdowns allowed to RBs",
       "0.8/game",
-      16
+      15
      ],
      [
       "Targets allowed to WRs",
@@ -1116,7 +1116,7 @@
      [
       "Touchdowns allowed to WRs",
       "1.2/game",
-      3
+      2
      ],
      [
       "Receiving yards allowed to TEs",
@@ -1158,7 +1158,7 @@
      [
       "Passing yards allowed to QBs",
       "254.1/game",
-      5
+      4
      ],
      [
       "Passing touchdowns allowed to QBs",
@@ -1173,12 +1173,12 @@
      [
       "Touchdowns allowed to RBs",
       "0.8/game",
-      16
+      15
      ],
      [
       "Targets allowed to WRs",
       "18.8/game",
-      12
+      11
      ],
      [
       "Catches allowed to WRs",
@@ -1188,7 +1188,7 @@
      [
       "Receiving yards allowed to WRs",
       "170.9/game",
-      4
+      3
      ],
      [
       "Touchdowns allowed to WRs",
@@ -1210,12 +1210,12 @@
      [
       "Passing yards allowed to QBs",
       "256.3/game",
-      4
+      3
      ],
      [
       "Passing touchdowns allowed to QBs",
       "1.9/game",
-      5
+      4
      ],
      [
       "Rushing yards allowed to RBs",
@@ -1230,12 +1230,12 @@
      [
       "Targets allowed to WRs",
       "18.7/game",
-      14
+      13
      ],
      [
       "Catches allowed to WRs",
       "12.3/game",
-      9
+      8
      ],
      [
       "Receiving yards allowed to WRs",
@@ -1316,7 +1316,7 @@
      [
       "Touchdowns allowed to WRs",
       "1.2/game",
-      3
+      2
      ],
      [
       "Receiving yards allowed to TEs",
@@ -1368,7 +1368,7 @@
      [
       "Touchdowns allowed to WRs",
       "1.2/game",
-      3
+      2
      ],
      [
       "Receiving yards allowed to TEs",
@@ -1623,12 +1623,12 @@
      [
       "Touchdowns allowed to RBs",
       "0.8/game",
-      16
+      15
      ],
      [
       "Targets allowed to WRs",
       "18.8/game",
-      12
+      11
      ],
      [
       "Catches allowed to WRs",
@@ -1659,7 +1659,7 @@
     "home": [
      [
       "Passing yards allowed to QBs",
-      "171.5/game",
+      "175.0/game",
       32
      ],
      [
@@ -1669,27 +1669,27 @@
      ],
      [
       "Rushing yards allowed to RBs",
-      "66.5/game",
+      "65.4/game",
       32
      ],
      [
       "Touchdowns allowed to RBs",
-      "0.9/game",
+      "0.8/game",
       15
      ],
      [
       "Targets allowed to WRs",
-      "16.2/game",
-      27
+      "16.5/game",
+      24
      ],
      [
       "Catches allowed to WRs",
-      "9.1/game",
-      31
+      "9.3/game",
+      30
      ],
      [
       "Receiving yards allowed to WRs",
-      "97.7/game",
+      "102.5/game",
       32
      ],
      [
@@ -1704,7 +1704,7 @@
      ],
      [
       "Touchdowns allowed to TEs",
-      "0.3/game",
+      "0.2/game",
       26
      ]
     ]
@@ -1796,7 +1796,7 @@
      [
       "Receiving yards allowed to TEs",
       "44.2/game",
-      28
+      27
      ],
      [
       "Touchdowns allowed to TEs",
@@ -1833,7 +1833,7 @@
      [
       "Catches allowed to WRs",
       "12.1/game",
-      11
+      10
      ],
      [
       "Receiving yards allowed to WRs",
@@ -1969,7 +1969,7 @@
      [
       "Touchdowns allowed to TEs",
       "0.2/game",
-      27
+      26
      ]
     ],
     "home": [
@@ -1991,7 +1991,7 @@
      [
       "Touchdowns allowed to RBs",
       "1.3/game",
-      3
+      4
      ],
      [
       "Targets allowed to WRs",
@@ -2001,7 +2001,7 @@
      [
       "Catches allowed to WRs",
       "12.6/game",
-      6
+      5
      ],
      [
       "Receiving yards allowed to WRs",
@@ -2078,7 +2078,7 @@
      [
       "Catches allowed to WRs",
       "12.6/game",
-      6
+      5
      ],
      [
       "Receiving yards allowed to WRs",
@@ -2135,7 +2135,7 @@
      [
       "Receiving yards allowed to WRs",
       "170.4/game",
-      5
+      4
      ],
      [
       "Touchdowns allowed to WRs",
