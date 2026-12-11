@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T05:22+00:00",
+ "updated": "2026-12-11T07:57+00:00",
  "season": 2026,
  "week": 14,
  "games": [
@@ -335,7 +335,7 @@
      [
       "Passing yards allowed to QBs",
       "246.9/game",
-      8
+      9
      ],
      [
       "Passing touchdowns allowed to QBs",
@@ -463,7 +463,7 @@
      [
       "Passing touchdowns allowed to QBs",
       "1.5/game",
-      17
+      16
      ],
      [
       "Rushing yards allowed to RBs",
@@ -498,7 +498,7 @@
      [
       "Receiving yards allowed to TEs",
       "43.8/game",
-      29
+      30
      ],
      [
       "Touchdowns allowed to TEs",
@@ -525,7 +525,7 @@
      [
       "Touchdowns allowed to RBs",
       "0.8/game",
-      15
+      16
      ],
      [
       "Targets allowed to WRs",
@@ -915,12 +915,12 @@
      [
       "Touchdowns allowed to RBs",
       "0.8/game",
-      15
+      16
      ],
      [
       "Targets allowed to WRs",
       "16.5/game",
-      24
+      25
      ],
      [
       "Catches allowed to WRs",
@@ -940,7 +940,7 @@
      [
       "Receiving yards allowed to TEs",
       "44.8/game",
-      25
+      26
      ],
      [
       "Touchdowns allowed to TEs",
@@ -967,7 +967,7 @@
      [
       "Touchdowns allowed to RBs",
       "0.8/game",
-      15
+      16
      ],
      [
       "Targets allowed to WRs",
@@ -992,7 +992,7 @@
      [
       "Receiving yards allowed to TEs",
       "44.7/game",
-      26
+      27
      ],
      [
       "Touchdowns allowed to TEs",
@@ -1044,7 +1044,7 @@
      [
       "Touchdowns allowed to RBs",
       "0.8/game",
-      15
+      16
      ],
      [
       "Targets allowed to WRs",
@@ -1204,7 +1204,7 @@
      [
       "Passing yards allowed to QBs",
       "247.8/game",
-      7
+      8
      ],
      [
       "Passing touchdowns allowed to QBs",
@@ -1489,12 +1489,12 @@
      [
       "Rushing yards allowed to RBs",
       "94.3/game",
-      16
+      15
      ],
      [
       "Touchdowns allowed to RBs",
       "0.8/game",
-      15
+      16
      ],
      [
       "Targets allowed to WRs",
@@ -1546,12 +1546,12 @@
      [
       "Touchdowns allowed to RBs",
       "0.8/game",
-      15
+      16
      ],
      [
       "Targets allowed to WRs",
       "16.5/game",
-      24
+      25
      ],
      [
       "Catches allowed to WRs",
@@ -1571,7 +1571,7 @@
      [
       "Receiving yards allowed to TEs",
       "44.2/game",
-      27
+      28
      ],
      [
       "Touchdowns allowed to TEs",
@@ -1667,7 +1667,7 @@
      [
       "Receiving yards allowed to TEs",
       "44.2/game",
-      27
+      28
      ],
      [
       "Touchdowns allowed to TEs",
@@ -1704,7 +1704,7 @@
      [
       "Catches allowed to WRs",
       "12.1/game",
-      10
+      9
      ],
      [
       "Receiving yards allowed to WRs",
@@ -1964,7 +1964,7 @@
      [
       "Receiving yards allowed to TEs",
       "46.8/game",
-      22
+      21
      ],
      [
       "Touchdowns allowed to TEs",
