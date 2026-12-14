@@ -1,187 +1,8 @@
 {
- "updated": "2026-12-14T03:19+00:00",
+ "updated": "2026-12-14T06:07+00:00",
  "season": 2026,
  "week": 14,
  "games": [
-  {
-   "away": "BUF",
-   "home": "GB",
-   "when": "Sunday 20:20",
-   "defense": {
-    "away": [
-     [
-      "Passing yards allowed to QBs",
-      "237.3/game",
-      18
-     ],
-     [
-      "Passing touchdowns allowed to QBs",
-      "1.4/game",
-      21
-     ],
-     [
-      "Rushing yards allowed to RBs",
-      "80.1/game",
-      26
-     ],
-     [
-      "Touchdowns allowed to RBs",
-      "0.9/game",
-      15
-     ],
-     [
-      "Targets allowed to WRs",
-      "19.7/game",
-      10
-     ],
-     [
-      "Catches allowed to WRs",
-      "10.6/game",
-      18
-     ],
-     [
-      "Receiving yards allowed to WRs",
-      "137.2/game",
-      25
-     ],
-     [
-      "Touchdowns allowed to WRs",
-      "0.9/game",
-      16
-     ],
-     [
-      "Receiving yards allowed to TEs",
-      "62.5/game",
-      6
-     ],
-     [
-      "Touchdowns allowed to TEs",
-      "0.2/game",
-      27
-     ]
-    ],
-    "home": [
-     [
-      "Passing yards allowed to QBs",
-      "212.3/game",
-      28
-     ],
-     [
-      "Passing touchdowns allowed to QBs",
-      "1.4/game",
-      21
-     ],
-     [
-      "Rushing yards allowed to RBs",
-      "116.3/game",
-      2
-     ],
-     [
-      "Touchdowns allowed to RBs",
-      "1.3/game",
-      4
-     ],
-     [
-      "Targets allowed to WRs",
-      "19.8/game",
-      9
-     ],
-     [
-      "Catches allowed to WRs",
-      "12.6/game",
-      7
-     ],
-     [
-      "Receiving yards allowed to WRs",
-      "142.4/game",
-      23
-     ],
-     [
-      "Touchdowns allowed to WRs",
-      "0.9/game",
-      16
-     ],
-     [
-      "Receiving yards allowed to TEs",
-      "38.5/game",
-      31
-     ],
-     [
-      "Touchdowns allowed to TEs",
-      "0.3/game",
-      18
-     ]
-    ]
-   },
-   "injuries": {
-    "away": [
-     [
-      "Greg Rousseau",
-      "LB",
-      "Out",
-      "knee"
-     ]
-    ],
-    "home": [
-     [
-      "Josh Jacobs",
-      "RB",
-      "Questionable",
-      "finger"
-     ],
-     [
-      "Aaron Banks",
-      "G",
-      "Questionable",
-      "elbow"
-     ],
-     [
-      "Sean Rhyan",
-      "C",
-      "Questionable",
-      "ankle"
-     ],
-     [
-      "Jonathan Ford",
-      "DT",
-      "Questionable",
-      "calf"
-     ],
-     [
-      "Skyy Moore",
-      "WR",
-      "Out",
-      "rib"
-     ],
-     [
-      "Jacob Monk",
-      "C",
-      "Questionable",
-      "quadricep"
-     ],
-     [
-      "Collin Oliver",
-      "LB",
-      "Out",
-      "calf"
-     ]
-    ]
-   },
-   "series": {
-    "summary": "No recent meetings",
-    "meetings": []
-   },
-   "history": {
-    "away": [],
-    "home": [
-     [
-      "Kaleb Johnson",
-      "1 games",
-      "3 rush yds/game"
-     ]
-    ]
-   }
-  },
   {
    "away": "PIT",
    "home": "JAX",
@@ -216,7 +37,7 @@
      [
       "Catches allowed to WRs",
       "12.6/game",
-      7
+      8
      ],
      [
       "Receiving yards allowed to WRs",
@@ -263,7 +84,7 @@
      [
       "Targets allowed to WRs",
       "19.9/game",
-      6
+      8
      ],
      [
       "Catches allowed to WRs",
