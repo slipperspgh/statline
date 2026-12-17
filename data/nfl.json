@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T20:48+00:00",
+ "updated": "2026-12-17T17:40+00:00",
  "season": 2026,
  "week": 15,
  "games": [
@@ -114,8 +114,70 @@
     ]
    },
    "injuries": {
-    "away": [],
-    "home": []
+    "away": [
+     [
+      "Mike Evans",
+      "WR",
+      "Questionable",
+      "achilles"
+     ],
+     [
+      "Dre Greenlaw",
+      "LB",
+      "Questionable",
+      "neck"
+     ],
+     [
+      "Deebo Samuel Sr.",
+      "WR",
+      "Questionable",
+      "shoulder"
+     ],
+     [
+      "Deommodore Lenoir",
+      "CB",
+      "Out",
+      "knee"
+     ],
+     [
+      "Dominick Puni",
+      "G",
+      "Questionable",
+      "knee"
+     ]
+    ],
+    "home": [
+     [
+      "Derwin James",
+      "S",
+      "Questionable",
+      "hamstring"
+     ],
+     [
+      "Daiyan Henley",
+      "LB",
+      "Out",
+      "knee"
+     ],
+     [
+      "Kimani Vidal",
+      "RB",
+      "Out",
+      "knee"
+     ],
+     [
+      "Tre Harris",
+      "WR",
+      "Questionable",
+      "back"
+     ],
+     [
+      "Travis Burke",
+      "T",
+      "Questionable",
+      "shoulder"
+     ]
+    ]
    },
    "series": {
     "summary": "No recent meetings",
