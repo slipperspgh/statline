@@ -1,199 +1,8 @@
 {
- "updated": "2026-12-17T20:19+00:00",
+ "updated": "2026-12-18T17:26+00:00",
  "season": 2026,
  "week": 15,
  "games": [
-  {
-   "away": "SF",
-   "home": "LAC",
-   "when": "Thursday 20:15",
-   "defense": {
-    "away": [
-     [
-      "Passing yards allowed to QBs",
-      "236.5/game",
-      18
-     ],
-     [
-      "Passing touchdowns allowed to QBs",
-      "1.5/game",
-      13
-     ],
-     [
-      "Rushing yards allowed to RBs",
-      "75.3/game",
-      27
-     ],
-     [
-      "Touchdowns allowed to RBs",
-      "0.5/game",
-      30
-     ],
-     [
-      "Targets allowed to WRs",
-      "19.8/game",
-      8
-     ],
-     [
-      "Catches allowed to WRs",
-      "12.0/game",
-      13
-     ],
-     [
-      "Receiving yards allowed to WRs",
-      "148.2/game",
-      16
-     ],
-     [
-      "Touchdowns allowed to WRs",
-      "1.0/game",
-      10
-     ],
-     [
-      "Receiving yards allowed to TEs",
-      "55.0/game",
-      12
-     ],
-     [
-      "Touchdowns allowed to TEs",
-      "0.3/game",
-      18
-     ]
-    ],
-    "home": [
-     [
-      "Passing yards allowed to QBs",
-      "237.4/game",
-      17
-     ],
-     [
-      "Passing touchdowns allowed to QBs",
-      "1.5/game",
-      13
-     ],
-     [
-      "Rushing yards allowed to RBs",
-      "104.2/game",
-      11
-     ],
-     [
-      "Touchdowns allowed to RBs",
-      "1.3/game",
-      5
-     ],
-     [
-      "Targets allowed to WRs",
-      "16.2/game",
-      28
-     ],
-     [
-      "Catches allowed to WRs",
-      "10.6/game",
-      17
-     ],
-     [
-      "Receiving yards allowed to WRs",
-      "145.2/game",
-      22
-     ],
-     [
-      "Touchdowns allowed to WRs",
-      "1.2/game",
-      5
-     ],
-     [
-      "Receiving yards allowed to TEs",
-      "66.0/game",
-      4
-     ],
-     [
-      "Touchdowns allowed to TEs",
-      "0.1/game",
-      32
-     ]
-    ]
-   },
-   "injuries": {
-    "away": [
-     [
-      "Mike Evans",
-      "WR",
-      "Questionable",
-      "achilles"
-     ],
-     [
-      "Dre Greenlaw",
-      "LB",
-      "Questionable",
-      "neck"
-     ],
-     [
-      "Deebo Samuel Sr.",
-      "WR",
-      "Questionable",
-      "shoulder"
-     ],
-     [
-      "Deommodore Lenoir",
-      "CB",
-      "Out",
-      "knee"
-     ],
-     [
-      "Dominick Puni",
-      "G",
-      "Questionable",
-      "knee"
-     ]
-    ],
-    "home": [
-     [
-      "Derwin James",
-      "S",
-      "Questionable",
-      "hamstring"
-     ],
-     [
-      "Daiyan Henley",
-      "LB",
-      "Out",
-      "knee"
-     ],
-     [
-      "Kimani Vidal",
-      "RB",
-      "Out",
-      "knee"
-     ],
-     [
-      "Tre Harris",
-      "WR",
-      "Questionable",
-      "back"
-     ],
-     [
-      "Travis Burke",
-      "T",
-      "Questionable",
-      "shoulder"
-     ]
-    ]
-   },
-   "series": {
-    "summary": "No recent meetings",
-    "meetings": []
-   },
-   "history": {
-    "away": [
-     [
-      "Mike Evans",
-      "1 games",
-      "159 rec yds/game"
-     ]
-    ],
-    "home": []
-   }
-  },
   {
    "away": "SEA",
    "home": "PHI",
@@ -248,7 +57,7 @@
      [
       "Touchdowns allowed to TEs",
       "0.3/game",
-      18
+      19
      ]
     ],
     "home": [
@@ -300,13 +109,87 @@
      [
       "Touchdowns allowed to TEs",
       "0.3/game",
-      18
+      19
      ]
     ]
    },
    "injuries": {
-    "away": [],
-    "home": []
+    "away": [
+     [
+      "DeMarcus Lawrence",
+      "LB",
+      "Out",
+      "shoulder"
+     ],
+     [
+      "Jarran Reed",
+      "DT",
+      "Questionable",
+      "toe"
+     ],
+     [
+      "Ty Okada",
+      "S",
+      "Out",
+      "knee"
+     ],
+     [
+      "Zach Charbonnet",
+      "RB",
+      "Questionable",
+      "knee"
+     ],
+     [
+      "Nehemiah Pritchett",
+      "CB",
+      "Out",
+      "hamstring"
+     ]
+    ],
+    "home": [
+     [
+      "Jonathan Jones",
+      "CB",
+      "Questionable",
+      "ankle"
+     ],
+     [
+      "Dallas Goedert",
+      "TE",
+      "Out",
+      "shoulder"
+     ],
+     [
+      "Riq Woolen",
+      "CB",
+      "Out",
+      "quadricep"
+     ],
+     [
+      "Kelee Ringo",
+      "CB",
+      "Out",
+      "hamstring"
+     ],
+     [
+      "Darius Cooper",
+      "WR",
+      "Out",
+      "knee"
+     ],
+     [
+      "Mac McWilliams",
+      "CB",
+      "Questionable",
+      "ankle"
+     ],
+     [
+      "Drew Kendall",
+      "C",
+      "Questionable",
+      "knee"
+     ]
+    ]
    },
    "series": {
     "summary": "SEA won 1 of the last 1",
@@ -337,7 +220,7 @@
      [
       "Passing yards allowed to QBs",
       "239.9/game",
-      14
+      16
      ],
      [
       "Passing touchdowns allowed to QBs",
@@ -382,19 +265,19 @@
      [
       "Touchdowns allowed to TEs",
       "0.3/game",
-      18
+      19
      ]
     ],
     "home": [
      [
       "Passing yards allowed to QBs",
       "240.8/game",
-      12
+      13
      ],
      [
       "Passing touchdowns allowed to QBs",
       "1.5/game",
-      13
+      15
      ],
      [
       "Rushing yards allowed to RBs",
@@ -424,7 +307,7 @@
      [
       "Touchdowns allowed to WRs",
       "1.1/game",
-      8
+      7
      ],
      [
       "Receiving yards allowed to TEs",
@@ -439,8 +322,64 @@
     ]
    },
    "injuries": {
-    "away": [],
-    "home": []
+    "away": [
+     [
+      "Cam Lewis",
+      "S",
+      "Out",
+      "ankle"
+     ],
+     [
+      "Coby Bryant",
+      "S",
+      "Questionable",
+      "knee"
+     ],
+     [
+      "Clark Phillips III",
+      "CB",
+      "Out",
+      "knee"
+     ],
+     [
+      "Austin Booker",
+      "DE",
+      "Questionable",
+      "oblique"
+     ],
+     [
+      "Colston Loveland",
+      "TE",
+      "Out",
+      "knee"
+     ],
+     [
+      "Ozzy Trapilo",
+      "T",
+      "Out",
+      "foot"
+     ],
+     [
+      "Hayden Large",
+      "TE",
+      "Questionable",
+      "abdomen"
+     ]
+    ],
+    "home": [
+     [
+      "Greg Rousseau",
+      "LB",
+      "Questionable",
+      "knee"
+     ],
+     [
+      "Keleki Latu",
+      "TE",
+      "Out",
+      "thumb"
+     ]
+    ]
    },
    "series": {
     "summary": "No recent meetings",
@@ -460,7 +399,7 @@
      [
       "Passing yards allowed to QBs",
       "239.5/game",
-      16
+      18
      ],
      [
       "Passing touchdowns allowed to QBs",
@@ -667,7 +606,7 @@
      [
       "Passing touchdowns allowed to QBs",
       "1.6/game",
-      11
+      12
      ],
      [
       "Rushing yards allowed to RBs",
@@ -692,12 +631,12 @@
      [
       "Receiving yards allowed to WRs",
       "146.2/game",
-      21
+      22
      ],
      [
       "Touchdowns allowed to WRs",
       "1.1/game",
-      8
+      7
      ],
      [
       "Receiving yards allowed to TEs",
@@ -707,7 +646,7 @@
      [
       "Touchdowns allowed to TEs",
       "0.3/game",
-      18
+      19
      ]
     ]
    },
@@ -806,7 +745,7 @@
      [
       "Passing yards allowed to QBs",
       "240.6/game",
-      13
+      14
      ],
      [
       "Passing touchdowns allowed to QBs",
@@ -942,7 +881,7 @@
      [
       "Targets allowed to WRs",
       "19.8/game",
-      8
+      9
      ],
      [
       "Catches allowed to WRs",
@@ -952,7 +891,7 @@
      [
       "Receiving yards allowed to WRs",
       "146.2/game",
-      20
+      21
      ],
      [
       "Touchdowns allowed to WRs",
@@ -999,7 +938,7 @@
      [
       "Catches allowed to WRs",
       "10.6/game",
-      17
+      18
      ],
      [
       "Receiving yards allowed to WRs",
@@ -1067,7 +1006,7 @@
      [
       "Passing touchdowns allowed to QBs",
       "1.5/game",
-      13
+      15
      ],
      [
       "Rushing yards allowed to RBs",
@@ -1102,7 +1041,7 @@
      [
       "Receiving yards allowed to TEs",
       "57.8/game",
-      11
+      12
      ],
      [
       "Touchdowns allowed to TEs",
@@ -1124,7 +1063,7 @@
      [
       "Rushing yards allowed to RBs",
       "73.8/game",
-      28
+      27
      ],
      [
       "Touchdowns allowed to RBs",
@@ -1159,7 +1098,7 @@
      [
       "Touchdowns allowed to TEs",
       "0.3/game",
-      18
+      19
      ]
     ]
    },
@@ -1255,7 +1194,7 @@
      [
       "Receiving yards allowed to WRs",
       "148.2/game",
-      16
+      17
      ],
      [
       "Touchdowns allowed to WRs",
@@ -1277,7 +1216,7 @@
      [
       "Passing yards allowed to QBs",
       "239.6/game",
-      15
+      17
      ],
      [
       "Passing touchdowns allowed to QBs",
@@ -1393,12 +1332,12 @@
      [
       "Passing touchdowns allowed to QBs",
       "1.5/game",
-      13
+      15
      ],
      [
       "Rushing yards allowed to RBs",
       "103.8/game",
-      12
+      11
      ],
      [
       "Touchdowns allowed to RBs",
@@ -1418,7 +1357,7 @@
      [
       "Receiving yards allowed to WRs",
       "146.5/game",
-      19
+      20
      ],
      [
       "Touchdowns allowed to WRs",
@@ -1445,7 +1384,7 @@
      [
       "Passing touchdowns allowed to QBs",
       "1.5/game",
-      13
+      15
      ],
      [
       "Rushing yards allowed to RBs",
@@ -1571,7 +1510,7 @@
      [
       "Touchdowns allowed to RBs",
       "1.3/game",
-      5
+      6
      ],
      [
       "Targets allowed to WRs",
@@ -1729,7 +1668,7 @@
      [
       "Passing touchdowns allowed to QBs",
       "1.6/game",
-      11
+      12
      ],
      [
       "Rushing yards allowed to RBs",
@@ -1769,7 +1708,7 @@
      [
       "Touchdowns allowed to TEs",
       "0.3/game",
-      18
+      19
      ]
     ],
     "home": [
@@ -1909,7 +1848,7 @@
      [
       "Catches allowed to WRs",
       "12.1/game",
-      11
+      12
      ],
      [
       "Receiving yards allowed to WRs",
@@ -1929,7 +1868,7 @@
      [
       "Touchdowns allowed to TEs",
       "0.3/game",
-      18
+      19
      ]
     ],
     "home": [
@@ -2017,7 +1956,7 @@
      [
       "Passing touchdowns allowed to QBs",
       "1.5/game",
-      13
+      15
      ],
      [
       "Rushing yards allowed to RBs",
@@ -2277,7 +2216,7 @@
      [
       "Touchdowns allowed to TEs",
       "0.3/game",
-      18
+      19
      ]
     ]
    },
@@ -2368,7 +2307,7 @@
      [
       "Catches allowed to WRs",
       "12.1/game",
-      11
+      12
      ],
      [
       "Receiving yards allowed to WRs",
