@@ -1,58 +1,58 @@
 {
- "updated": "2026-12-21T22:51+00:00",
+ "updated": "2026-12-22T18:47+00:00",
  "season": 2026,
- "week": 15,
+ "week": 16,
  "games": [
   {
-   "away": "NE",
-   "home": "KC",
-   "when": "Monday 20:15",
+   "away": "HOU",
+   "home": "PHI",
+   "when": "Thursday 20:15",
    "defense": {
     "away": [
      [
       "Passing yards allowed to QBs",
-      "248.4/game",
-      7
+      "229.1/game",
+      22
      ],
      [
       "Passing touchdowns allowed to QBs",
-      "1.5/game",
-      19
+      "1.1/game",
+      27
      ],
      [
       "Rushing yards allowed to RBs",
-      "91.8/game",
-      19
+      "95.7/game",
+      17
      ],
      [
       "Touchdowns allowed to RBs",
-      "0.8/game",
-      19
+      "0.9/game",
+      14
      ],
      [
       "Targets allowed to WRs",
-      "18.1/game",
+      "17.9/game",
       15
      ],
      [
       "Catches allowed to WRs",
-      "12.1/game",
-      12
+      "10.3/game",
+      21
      ],
      [
       "Receiving yards allowed to WRs",
-      "166.4/game",
-      6
+      "154.4/game",
+      10
      ],
      [
       "Touchdowns allowed to WRs",
-      "1.2/game",
-      3
+      "0.6/game",
+      28
      ],
      [
       "Receiving yards allowed to TEs",
-      "44.9/game",
-      25
+      "47.4/game",
+      21
      ],
      [
       "Touchdowns allowed to TEs",
@@ -63,18 +63,1984 @@
     "home": [
      [
       "Passing yards allowed to QBs",
-      "202.2/game",
+      "243.9/game",
+      11
+     ],
+     [
+      "Passing touchdowns allowed to QBs",
+      "1.7/game",
+      8
+     ],
+     [
+      "Rushing yards allowed to RBs",
+      "109.1/game",
+      6
+     ],
+     [
+      "Touchdowns allowed to RBs",
+      "0.8/game",
+      20
+     ],
+     [
+      "Targets allowed to WRs",
+      "20.6/game",
+      4
+     ],
+     [
+      "Catches allowed to WRs",
+      "12.8/game",
+      5
+     ],
+     [
+      "Receiving yards allowed to WRs",
+      "178.0/game",
+      2
+     ],
+     [
+      "Touchdowns allowed to WRs",
+      "1.3/game",
+      2
+     ],
+     [
+      "Receiving yards allowed to TEs",
+      "44.8/game",
+      26
+     ],
+     [
+      "Touchdowns allowed to TEs",
+      "0.3/game",
+      19
+     ]
+    ]
+   },
+   "injuries": {
+    "away": [],
+    "home": []
+   },
+   "series": {
+    "summary": "No recent meetings",
+    "meetings": []
+   },
+   "history": {
+    "away": [],
+    "home": []
+   }
+  },
+  {
+   "away": "GB",
+   "home": "CHI",
+   "when": "Friday 13:00",
+   "defense": {
+    "away": [
+     [
+      "Passing yards allowed to QBs",
+      "208.1/game",
+      28
+     ],
+     [
+      "Passing touchdowns allowed to QBs",
+      "1.6/game",
+      13
+     ],
+     [
+      "Rushing yards allowed to RBs",
+      "110.1/game",
+      4
+     ],
+     [
+      "Touchdowns allowed to RBs",
+      "1.3/game",
+      5
+     ],
+     [
+      "Targets allowed to WRs",
+      "19.1/game",
+      11
+     ],
+     [
+      "Catches allowed to WRs",
+      "12.5/game",
+      8
+     ],
+     [
+      "Receiving yards allowed to WRs",
+      "142.0/game",
+      25
+     ],
+     [
+      "Touchdowns allowed to WRs",
+      "1.1/game",
+      8
+     ],
+     [
+      "Receiving yards allowed to TEs",
+      "37.7/game",
+      31
+     ],
+     [
+      "Touchdowns allowed to TEs",
+      "0.3/game",
+      19
+     ]
+    ],
+    "home": [
+     [
+      "Passing yards allowed to QBs",
+      "243.9/game",
+      10
+     ],
+     [
+      "Passing touchdowns allowed to QBs",
+      "1.4/game",
+      19
+     ],
+     [
+      "Rushing yards allowed to RBs",
+      "89.4/game",
+      21
+     ],
+     [
+      "Touchdowns allowed to RBs",
+      "0.9/game",
+      14
+     ],
+     [
+      "Targets allowed to WRs",
+      "18.4/game",
+      14
+     ],
+     [
+      "Catches allowed to WRs",
+      "10.8/game",
+      15
+     ],
+     [
+      "Receiving yards allowed to WRs",
+      "164.4/game",
+      7
+     ],
+     [
+      "Touchdowns allowed to WRs",
+      "0.9/game",
+      15
+     ],
+     [
+      "Receiving yards allowed to TEs",
+      "43.3/game",
+      29
+     ],
+     [
+      "Touchdowns allowed to TEs",
+      "0.3/game",
+      19
+     ]
+    ]
+   },
+   "injuries": {
+    "away": [],
+    "home": []
+   },
+   "series": {
+    "summary": "GB won 1 of the last 3",
+    "meetings": [
+     [
+      "2026, Week 5",
+      "GB 31, CHI 7"
+     ],
+     [
+      "2025, Week 19",
+      "CHI 31, GB 27"
+     ],
+     [
+      "2025, Week 16",
+      "CHI 22, GB 16"
+     ]
+    ]
+   },
+   "history": {
+    "away": [
+     [
+      "Jordan Love",
+      "5 games",
+      "202 pass yds/game"
+     ],
+     [
+      "Josh Jacobs",
+      "4 games",
+      "60 rush yds/game"
+     ],
+     [
+      "Christian Watson",
+      "5 games",
+      "80 rec yds/game"
+     ]
+    ],
+    "home": [
+     [
+      "Caleb Williams",
+      "4 games",
+      "204 pass yds/game"
+     ],
+     [
+      "D'Andre Swift",
+      "5 games",
+      "60 rush yds/game"
+     ],
+     [
+      "Rome Odunze",
+      "3 games",
+      "41 rec yds/game"
+     ]
+    ]
+   }
+  },
+  {
+   "away": "BUF",
+   "home": "DEN",
+   "when": "Friday 16:30",
+   "defense": {
+    "away": [
+     [
+      "Passing yards allowed to QBs",
+      "251.5/game",
+      6
+     ],
+     [
+      "Passing touchdowns allowed to QBs",
+      "1.5/game",
+      17
+     ],
+     [
+      "Rushing yards allowed to RBs",
+      "79.5/game",
+      26
+     ],
+     [
+      "Touchdowns allowed to RBs",
+      "1.0/game",
+      9
+     ],
+     [
+      "Targets allowed to WRs",
+      "20.1/game",
+      6
+     ],
+     [
+      "Catches allowed to WRs",
+      "11.2/game",
+      14
+     ],
+     [
+      "Receiving yards allowed to WRs",
+      "152.2/game",
+      14
+     ],
+     [
+      "Touchdowns allowed to WRs",
+      "1.1/game",
+      8
+     ],
+     [
+      "Receiving yards allowed to TEs",
+      "60.5/game",
+      10
+     ],
+     [
+      "Touchdowns allowed to TEs",
+      "0.2/game",
+      28
+     ]
+    ],
+    "home": [
+     [
+      "Passing yards allowed to QBs",
+      "229.6/game",
+      21
+     ],
+     [
+      "Passing touchdowns allowed to QBs",
+      "1.6/game",
+      13
+     ],
+     [
+      "Rushing yards allowed to RBs",
+      "98.6/game",
+      14
+     ],
+     [
+      "Touchdowns allowed to RBs",
+      "0.6/game",
+      26
+     ],
+     [
+      "Targets allowed to WRs",
+      "16.8/game",
+      22
+     ],
+     [
+      "Catches allowed to WRs",
+      "9.4/game",
+      30
+     ],
+     [
+      "Receiving yards allowed to WRs",
+      "119.1/game",
+      30
+     ],
+     [
+      "Touchdowns allowed to WRs",
+      "0.7/game",
+      25
+     ],
+     [
+      "Receiving yards allowed to TEs",
+      "66.4/game",
+      4
+     ],
+     [
+      "Touchdowns allowed to TEs",
+      "0.6/game",
+      7
+     ]
+    ]
+   },
+   "injuries": {
+    "away": [],
+    "home": []
+   },
+   "series": {
+    "summary": "BUF won 1 of the last 3",
+    "meetings": [
+     [
+      "2025, Week 20",
+      "DEN 33, BUF 30"
+     ],
+     [
+      "2024, Week 19",
+      "BUF 31, DEN 7"
+     ],
+     [
+      "2023, Week 10",
+      "BUF 22, DEN 24"
+     ]
+    ]
+   },
+   "history": {
+    "away": [],
+    "home": [
+     [
+      "Jaylen Waddle",
+      "4 games",
+      "40 rec yds/game"
+     ]
+    ]
+   }
+  },
+  {
+   "away": "LA",
+   "home": "SEA",
+   "when": "Friday 20:15",
+   "defense": {
+    "away": [
+     [
+      "Passing yards allowed to QBs",
+      "206.3/game",
+      29
+     ],
+     [
+      "Passing touchdowns allowed to QBs",
+      "1.0/game",
+      28
+     ],
+     [
+      "Rushing yards allowed to RBs",
+      "71.4/game",
+      29
+     ],
+     [
+      "Touchdowns allowed to RBs",
+      "0.4/game",
+      31
+     ],
+     [
+      "Targets allowed to WRs",
+      "16.3/game",
+      28
+     ],
+     [
+      "Catches allowed to WRs",
+      "9.6/game",
+      29
+     ],
+     [
+      "Receiving yards allowed to WRs",
+      "123.9/game",
+      29
+     ],
+     [
+      "Touchdowns allowed to WRs",
+      "0.7/game",
+      25
+     ],
+     [
+      "Receiving yards allowed to TEs",
+      "41.1/game",
+      30
+     ],
+     [
+      "Touchdowns allowed to TEs",
+      "0.1/game",
+      31
+     ]
+    ],
+    "home": [
+     [
+      "Passing yards allowed to QBs",
+      "180.0/game",
+      32
+     ],
+     [
+      "Passing touchdowns allowed to QBs",
+      "1.0/game",
+      28
+     ],
+     [
+      "Rushing yards allowed to RBs",
+      "65.4/game",
+      31
+     ],
+     [
+      "Touchdowns allowed to RBs",
+      "0.7/game",
+      23
+     ],
+     [
+      "Targets allowed to WRs",
+      "16.2/game",
+      29
+     ],
+     [
+      "Catches allowed to WRs",
+      "9.3/game",
+      31
+     ],
+     [
+      "Receiving yards allowed to WRs",
+      "107.2/game",
+      32
+     ],
+     [
+      "Touchdowns allowed to WRs",
+      "0.5/game",
+      29
+     ],
+     [
+      "Receiving yards allowed to TEs",
+      "46.1/game",
+      24
+     ],
+     [
+      "Touchdowns allowed to TEs",
+      "0.3/game",
+      19
+     ]
+    ]
+   },
+   "injuries": {
+    "away": [],
+    "home": []
+   },
+   "series": {
+    "summary": "LA won 1 of the last 3",
+    "meetings": [
+     [
+      "2025, Week 21",
+      "SEA 31, LA 27"
+     ],
+     [
+      "2025, Week 16",
+      "SEA 38, LA 37"
+     ],
+     [
+      "2025, Week 11",
+      "LA 21, SEA 19"
+     ]
+    ]
+   },
+   "history": {
+    "away": [
+     [
+      "Matthew Stafford",
+      "3 games",
+      "295 pass yds/game"
+     ],
+     [
+      "Blake Corum",
+      "4 games",
+      "17 rush yds/game"
+     ],
+     [
+      "Puka Nacua",
+      "3 games",
+      "104 rec yds/game"
+     ]
+    ],
+    "home": [
+     [
+      "Sam Darnold",
+      "3 games",
+      "263 pass yds/game"
+     ],
+     [
+      "Emanuel Wilson",
+      "1 games",
+      "24 rush yds/game"
+     ],
+     [
+      "Jaxon Smith-Njigba",
+      "4 games",
+      "98 rec yds/game"
+     ]
+    ]
+   }
+  },
+  {
+   "away": "TB",
+   "home": "ATL",
+   "when": "Sunday 13:00",
+   "defense": {
+    "away": [
+     [
+      "Passing yards allowed to QBs",
+      "239.7/game",
+      16
+     ],
+     [
+      "Passing touchdowns allowed to QBs",
+      "1.4/game",
+      19
+     ],
+     [
+      "Rushing yards allowed to RBs",
+      "82.9/game",
+      25
+     ],
+     [
+      "Touchdowns allowed to RBs",
+      "0.9/game",
+      14
+     ],
+     [
+      "Targets allowed to WRs",
+      "17.2/game",
+      20
+     ],
+     [
+      "Catches allowed to WRs",
+      "10.7/game",
+      17
+     ],
+     [
+      "Receiving yards allowed to WRs",
+      "150.5/game",
+      15
+     ],
+     [
+      "Touchdowns allowed to WRs",
+      "0.9/game",
+      20
+     ],
+     [
+      "Receiving yards allowed to TEs",
+      "63.8/game",
+      7
+     ],
+     [
+      "Touchdowns allowed to TEs",
+      "0.6/game",
+      7
+     ]
+    ],
+    "home": [
+     [
+      "Passing yards allowed to QBs",
+      "243.8/game",
+      12
+     ],
+     [
+      "Passing touchdowns allowed to QBs",
+      "1.7/game",
+      8
+     ],
+     [
+      "Rushing yards allowed to RBs",
+      "105.9/game",
+      9
+     ],
+     [
+      "Touchdowns allowed to RBs",
+      "1.2/game",
+      6
+     ],
+     [
+      "Targets allowed to WRs",
+      "18.4/game",
+      13
+     ],
+     [
+      "Catches allowed to WRs",
+      "12.4/game",
+      9
+     ],
+     [
+      "Receiving yards allowed to WRs",
+      "153.4/game",
+      11
+     ],
+     [
+      "Touchdowns allowed to WRs",
+      "0.9/game",
+      15
+     ],
+     [
+      "Receiving yards allowed to TEs",
+      "50.2/game",
+      17
+     ],
+     [
+      "Touchdowns allowed to TEs",
+      "0.4/game",
+      12
+     ]
+    ]
+   },
+   "injuries": {
+    "away": [],
+    "home": []
+   },
+   "series": {
+    "summary": "TB won 2 of the last 3",
+    "meetings": [
+     [
+      "2026, Week 8",
+      "TB 16, ATL 0"
+     ],
+     [
+      "2025, Week 15",
+      "TB 28, ATL 29"
+     ],
+     [
+      "2025, Week 1",
+      "ATL 20, TB 23"
+     ]
+    ]
+   },
+   "history": {
+    "away": [
+     [
+      "Baker Mayfield",
+      "5 games",
+      "191 pass yds/game"
+     ],
+     [
+      "Bucky Irving",
+      "5 games",
+      "71 rush yds/game"
+     ],
+     [
+      "Emeka Egbuka",
+      "2 games",
+      "66 rec yds/game"
+     ]
+    ],
+    "home": [
+     [
+      "Michael Penix Jr.",
+      "2 games",
+      "212 pass yds/game"
+     ],
+     [
+      "Bijan Robinson",
+      "5 games",
+      "63 rush yds/game"
+     ],
+     [
+      "Drake London",
+      "4 games",
+      "63 rec yds/game"
+     ]
+    ]
+   }
+  },
+  {
+   "away": "CLE",
+   "home": "BAL",
+   "when": "Sunday 13:00",
+   "defense": {
+    "away": [
+     [
+      "Passing yards allowed to QBs",
+      "219.9/game",
+      25
+     ],
+     [
+      "Passing touchdowns allowed to QBs",
+      "1.4/game",
+      24
+     ],
+     [
+      "Rushing yards allowed to RBs",
+      "101.9/game",
+      13
+     ],
+     [
+      "Touchdowns allowed to RBs",
+      "0.8/game",
+      20
+     ],
+     [
+      "Targets allowed to WRs",
+      "19.1/game",
+      10
+     ],
+     [
+      "Catches allowed to WRs",
+      "10.8/game",
+      15
+     ],
+     [
+      "Receiving yards allowed to WRs",
+      "142.9/game",
+      23
+     ],
+     [
+      "Touchdowns allowed to WRs",
+      "0.8/game",
+      23
+     ],
+     [
+      "Receiving yards allowed to TEs",
+      "50.4/game",
+      16
+     ],
+     [
+      "Touchdowns allowed to TEs",
+      "0.5/game",
+      11
+     ]
+    ],
+    "home": [
+     [
+      "Passing yards allowed to QBs",
+      "244.4/game",
+      8
+     ],
+     [
+      "Passing touchdowns allowed to QBs",
+      "1.4/game",
+      19
+     ],
+     [
+      "Rushing yards allowed to RBs",
+      "83.4/game",
+      23
+     ],
+     [
+      "Touchdowns allowed to RBs",
+      "0.9/game",
+      14
+     ],
+     [
+      "Targets allowed to WRs",
+      "18.8/game",
+      12
+     ],
+     [
+      "Catches allowed to WRs",
+      "12.4/game",
+      9
+     ],
+     [
+      "Receiving yards allowed to WRs",
+      "164.5/game",
+      6
+     ],
+     [
+      "Touchdowns allowed to WRs",
+      "0.8/game",
+      23
+     ],
+     [
+      "Receiving yards allowed to TEs",
+      "57.6/game",
+      12
+     ],
+     [
+      "Touchdowns allowed to TEs",
+      "0.6/game",
+      5
+     ]
+    ]
+   },
+   "injuries": {
+    "away": [],
+    "home": []
+   },
+   "series": {
+    "summary": "CLE won 1 of the last 3",
+    "meetings": [
+     [
+      "2026, Week 6",
+      "CLE 13, BAL 10"
+     ],
+     [
+      "2025, Week 11",
+      "CLE 16, BAL 23"
+     ],
+     [
+      "2025, Week 2",
+      "BAL 41, CLE 17"
+     ]
+    ]
+   },
+   "history": {
+    "away": [
+     [
+      "Deshaun Watson",
+      "1 games",
+      "164 pass yds/game"
+     ],
+     [
+      "Quinshon Judkins",
+      "2 games",
+      "60 rush yds/game"
+     ],
+     [
+      "KC Concepcion",
+      "1 games",
+      "37 rec yds/game"
+     ]
+    ],
+    "home": [
+     [
+      "Derrick Henry",
+      "5 games",
+      "79 rush yds/game"
+     ],
+     [
+      "Zay Flowers",
+      "5 games",
+      "69 rec yds/game"
+     ]
+    ]
+   }
+  },
+  {
+   "away": "CIN",
+   "home": "IND",
+   "when": "Saturday 16:30",
+   "defense": {
+    "away": [
+     [
+      "Passing yards allowed to QBs",
+      "247.9/game",
+      7
+     ],
+     [
+      "Passing touchdowns allowed to QBs",
+      "1.4/game",
+      19
+     ],
+     [
+      "Rushing yards allowed to RBs",
+      "89.9/game",
+      20
+     ],
+     [
+      "Touchdowns allowed to RBs",
+      "0.7/game",
+      23
+     ],
+     [
+      "Targets allowed to WRs",
+      "16.9/game",
+      21
+     ],
+     [
+      "Catches allowed to WRs",
+      "10.3/game",
+      21
+     ],
+     [
+      "Receiving yards allowed to WRs",
+      "145.1/game",
+      21
+     ],
+     [
+      "Touchdowns allowed to WRs",
+      "1.1/game",
+      4
+     ],
+     [
+      "Receiving yards allowed to TEs",
+      "73.1/game",
+      1
+     ],
+     [
+      "Touchdowns allowed to TEs",
+      "0.3/game",
+      19
+     ]
+    ],
+    "home": [
+     [
+      "Passing yards allowed to QBs",
+      "227.2/game",
+      23
+     ],
+     [
+      "Passing touchdowns allowed to QBs",
+      "1.6/game",
+      13
+     ],
+     [
+      "Rushing yards allowed to RBs",
+      "106.6/game",
+      8
+     ],
+     [
+      "Touchdowns allowed to RBs",
+      "0.7/game",
+      23
+     ],
+     [
+      "Targets allowed to WRs",
+      "16.6/game",
+      23
+     ],
+     [
+      "Catches allowed to WRs",
+      "10.1/game",
+      23
+     ],
+     [
+      "Receiving yards allowed to WRs",
+      "148.1/game",
+      17
+     ],
+     [
+      "Touchdowns allowed to WRs",
+      "0.9/game",
+      20
+     ],
+     [
+      "Receiving yards allowed to TEs",
+      "46.4/game",
+      23
+     ],
+     [
+      "Touchdowns allowed to TEs",
+      "0.6/game",
+      5
+     ]
+    ]
+   },
+   "injuries": {
+    "away": [],
+    "home": []
+   },
+   "series": {
+    "summary": "CIN won 1 of the last 1",
+    "meetings": [
+     [
+      "2023, Week 14",
+      "CIN 34, IND 14"
+     ]
+    ]
+   },
+   "history": {
+    "away": [],
+    "home": [
+     [
+      "Daniel Jones",
+      "1 games",
+      "205 pass yds/game"
+     ],
+     [
+      "Josh Downs",
+      "1 games",
+      "17 rec yds/game"
+     ]
+    ]
+   }
+  },
+  {
+   "away": "LAC",
+   "home": "MIA",
+   "when": "Sunday 13:00",
+   "defense": {
+    "away": [
+     [
+      "Passing yards allowed to QBs",
+      "243.8/game",
+      12
+     ],
+     [
+      "Passing touchdowns allowed to QBs",
+      "1.6/game",
+      10
+     ],
+     [
+      "Rushing yards allowed to RBs",
+      "103.2/game",
+      12
+     ],
+     [
+      "Touchdowns allowed to RBs",
+      "1.4/game",
+      4
+     ],
+     [
+      "Targets allowed to WRs",
+      "16.2/game",
+      29
+     ],
+     [
+      "Catches allowed to WRs",
+      "10.6/game",
+      18
+     ],
+     [
+      "Receiving yards allowed to WRs",
+      "146.9/game",
+      19
+     ],
+     [
+      "Touchdowns allowed to WRs",
+      "1.1/game",
+      8
+     ],
+     [
+      "Receiving yards allowed to TEs",
+      "64.0/game",
+      6
+     ],
+     [
+      "Touchdowns allowed to TEs",
+      "0.1/game",
+      31
+     ]
+    ],
+    "home": [
+     [
+      "Passing yards allowed to QBs",
+      "225.8/game",
+      24
+     ],
+     [
+      "Passing touchdowns allowed to QBs",
+      "1.9/game",
+      6
+     ],
+     [
+      "Rushing yards allowed to RBs",
+      "107.0/game",
+      7
+     ],
+     [
+      "Touchdowns allowed to RBs",
+      "1.1/game",
+      8
+     ],
+     [
+      "Targets allowed to WRs",
+      "15.1/game",
+      32
+     ],
+     [
+      "Catches allowed to WRs",
+      "10.6/game",
+      18
+     ],
+     [
+      "Receiving yards allowed to WRs",
+      "142.9/game",
+      23
+     ],
+     [
+      "Touchdowns allowed to WRs",
+      "0.9/game",
+      15
+     ],
+     [
+      "Receiving yards allowed to TEs",
+      "49.1/game",
+      19
+     ],
+     [
+      "Touchdowns allowed to TEs",
+      "0.4/game",
+      12
+     ]
+    ]
+   },
+   "injuries": {
+    "away": [],
+    "home": []
+   },
+   "series": {
+    "summary": "LAC won 1 of the last 2",
+    "meetings": [
+     [
+      "2025, Week 6",
+      "MIA 27, LAC 29"
+     ],
+     [
+      "2023, Week 1",
+      "LAC 34, MIA 36"
+     ]
+    ]
+   },
+   "history": {
+    "away": [
+     [
+      "Justin Herbert",
+      "1 games",
+      "264 pass yds/game"
+     ],
+     [
+      "Ladd McConkey",
+      "1 games",
+      "100 rec yds/game"
+     ]
+    ],
+    "home": [
+     [
+      "Ollie Gordon II",
+      "1 games",
+      "1 rush yds/game"
+     ]
+    ]
+   }
+  },
+  {
+   "away": "WAS",
+   "home": "MIN",
+   "when": "Saturday 20:00",
+   "defense": {
+    "away": [
+     [
+      "Passing yards allowed to QBs",
+      "259.9/game",
+      3
+     ],
+     [
+      "Passing touchdowns allowed to QBs",
+      "1.9/game",
+      4
+     ],
+     [
+      "Rushing yards allowed to RBs",
+      "83.4/game",
+      22
+     ],
+     [
+      "Touchdowns allowed to RBs",
+      "0.6/game",
+      26
+     ],
+     [
+      "Targets allowed to WRs",
+      "19.3/game",
+      9
+     ],
+     [
+      "Catches allowed to WRs",
+      "12.7/game",
+      6
+     ],
+     [
+      "Receiving yards allowed to WRs",
+      "152.8/game",
+      12
+     ],
+     [
+      "Touchdowns allowed to WRs",
+      "1.1/game",
+      8
+     ],
+     [
+      "Receiving yards allowed to TEs",
+      "71.1/game",
+      2
+     ],
+     [
+      "Touchdowns allowed to TEs",
+      "0.8/game",
+      3
+     ]
+    ],
+    "home": [
+     [
+      "Passing yards allowed to QBs",
+      "195.6/game",
+      31
+     ],
+     [
+      "Passing touchdowns allowed to QBs",
+      "0.8/game",
+      31
+     ],
+     [
+      "Rushing yards allowed to RBs",
+      "97.3/game",
+      15
+     ],
+     [
+      "Touchdowns allowed to RBs",
+      "0.6/game",
+      26
+     ],
+     [
+      "Targets allowed to WRs",
+      "16.5/game",
+      25
+     ],
+     [
+      "Catches allowed to WRs",
+      "9.9/game",
+      27
+     ],
+     [
+      "Receiving yards allowed to WRs",
+      "127.2/game",
+      27
+     ],
+     [
+      "Touchdowns allowed to WRs",
+      "0.5/game",
+      29
+     ],
+     [
+      "Receiving yards allowed to TEs",
+      "45.3/game",
+      25
+     ],
+     [
+      "Touchdowns allowed to TEs",
+      "0.3/game",
+      19
+     ]
+    ]
+   },
+   "injuries": {
+    "away": [],
+    "home": []
+   },
+   "series": {
+    "summary": "WAS won 0 of the last 1",
+    "meetings": [
+     [
+      "2025, Week 14",
+      "MIN 31, WAS 0"
+     ]
+    ]
+   },
+   "history": {
+    "away": [
+     [
+      "Jayden Daniels",
+      "1 games",
+      "78 pass yds/game"
+     ],
+     [
+      "Jacory Croskey-Merritt",
+      "1 games",
+      "32 rush yds/game"
+     ],
+     [
+      "Stefon Diggs",
+      "1 games",
+      "94 rec yds/game"
+     ]
+    ],
+    "home": [
+     [
+      "Aaron Jones",
+      "1 games",
+      "76 rush yds/game"
+     ],
+     [
+      "Justin Jefferson",
+      "1 games",
+      "11 rec yds/game"
+     ]
+    ]
+   }
+  },
+  {
+   "away": "ARI",
+   "home": "NO",
+   "when": "Sunday 13:00",
+   "defense": {
+    "away": [
+     [
+      "Passing yards allowed to QBs",
+      "233.4/game",
+      18
+     ],
+     [
+      "Passing touchdowns allowed to QBs",
+      "2.1/game",
+      1
+     ],
+     [
+      "Rushing yards allowed to RBs",
+      "109.5/game",
+      5
+     ],
+     [
+      "Touchdowns allowed to RBs",
+      "1.0/game",
+      9
+     ],
+     [
+      "Targets allowed to WRs",
+      "15.6/game",
+      31
+     ],
+     [
+      "Catches allowed to WRs",
+      "10.0/game",
+      25
+     ],
+     [
+      "Receiving yards allowed to WRs",
+      "146.6/game",
+      20
+     ],
+     [
+      "Touchdowns allowed to WRs",
+      "1.1/game",
+      4
+     ],
+     [
+      "Receiving yards allowed to TEs",
+      "56.2/game",
+      14
+     ],
+     [
+      "Touchdowns allowed to TEs",
+      "0.9/game",
+      1
+     ]
+    ],
+    "home": [
+     [
+      "Passing yards allowed to QBs",
+      "242.1/game",
+      14
+     ],
+     [
+      "Passing touchdowns allowed to QBs",
+      "1.6/game",
+      10
+     ],
+     [
+      "Rushing yards allowed to RBs",
+      "113.6/game",
+      3
+     ],
+     [
+      "Touchdowns allowed to RBs",
+      "1.5/game",
+      1
+     ],
+     [
+      "Targets allowed to WRs",
+      "16.5/game",
+      25
+     ],
+     [
+      "Catches allowed to WRs",
+      "10.0/game",
+      25
+     ],
+     [
+      "Receiving yards allowed to WRs",
+      "144.1/game",
+      22
+     ],
+     [
+      "Touchdowns allowed to WRs",
+      "0.9/game",
+      20
+     ],
+     [
+      "Receiving yards allowed to TEs",
+      "60.9/game",
+      9
+     ],
+     [
+      "Touchdowns allowed to TEs",
+      "0.6/game",
+      7
+     ]
+    ]
+   },
+   "injuries": {
+    "away": [],
+    "home": []
+   },
+   "series": {
+    "summary": "ARI won 1 of the last 1",
+    "meetings": [
+     [
+      "2025, Week 1",
+      "NO 13, ARI 20"
+     ]
+    ]
+   },
+   "history": {
+    "away": [
+     [
+      "Tyler Allgeier",
+      "4 games",
+      "45 rush yds/game"
+     ],
+     [
+      "Michael Wilson",
+      "1 games",
+      "5 rec yds/game"
+     ]
+    ],
+    "home": [
+     [
+      "Travis Etienne",
+      "1 games",
+      "86 rush yds/game"
+     ],
+     [
+      "Chris Olave",
+      "1 games",
+      "54 rec yds/game"
+     ]
+    ]
+   }
+  },
+  {
+   "away": "NE",
+   "home": "NYJ",
+   "when": "Sunday 13:00",
+   "defense": {
+    "away": [
+     [
+      "Passing yards allowed to QBs",
+      "238.4/game",
+      17
+     ],
+     [
+      "Passing touchdowns allowed to QBs",
+      "1.4/game",
+      24
+     ],
+     [
+      "Rushing yards allowed to RBs",
+      "94.6/game",
+      18
+     ],
+     [
+      "Touchdowns allowed to RBs",
+      "0.9/game",
+      12
+     ],
+     [
+      "Targets allowed to WRs",
+      "17.5/game",
+      18
+     ],
+     [
+      "Catches allowed to WRs",
+      "11.6/game",
+      13
+     ],
+     [
+      "Receiving yards allowed to WRs",
+      "156.8/game",
+      9
+     ],
+     [
+      "Touchdowns allowed to WRs",
+      "1.1/game",
+      4
+     ],
+     [
+      "Receiving yards allowed to TEs",
+      "46.9/game",
+      22
+     ],
+     [
+      "Touchdowns allowed to TEs",
+      "0.2/game",
+      28
+     ]
+    ],
+    "home": [
+     [
+      "Passing yards allowed to QBs",
+      "216.9/game",
+      26
+     ],
+     [
+      "Passing touchdowns allowed to QBs",
+      "1.6/game",
+      10
+     ],
+     [
+      "Rushing yards allowed to RBs",
+      "105.1/game",
+      10
+     ],
+     [
+      "Touchdowns allowed to RBs",
+      "0.9/game",
+      12
+     ],
+     [
+      "Targets allowed to WRs",
+      "16.5/game",
+      25
+     ],
+     [
+      "Catches allowed to WRs",
+      "9.9/game",
+      27
+     ],
+     [
+      "Receiving yards allowed to WRs",
+      "124.7/game",
+      28
+     ],
+     [
+      "Touchdowns allowed to WRs",
+      "1.1/game",
+      8
+     ],
+     [
+      "Receiving yards allowed to TEs",
+      "62.9/game",
+      8
+     ],
+     [
+      "Touchdowns allowed to TEs",
+      "0.3/game",
+      19
+     ]
+    ]
+   },
+   "injuries": {
+    "away": [],
+    "home": []
+   },
+   "series": {
+    "summary": "NE won 3 of the last 3",
+    "meetings": [
+     [
+      "2026, Week 6",
+      "NE 26, NYJ 19"
+     ],
+     [
+      "2025, Week 17",
+      "NYJ 10, NE 42"
+     ],
+     [
+      "2025, Week 11",
+      "NE 27, NYJ 14"
+     ]
+    ]
+   },
+   "history": {
+    "away": [
+     [
+      "Drake Maye",
+      "5 games",
+      "163 pass yds/game"
+     ],
+     [
+      "Rhamondre Stevenson",
+      "4 games",
+      "38 rush yds/game"
+     ],
+     [
+      "DeMario Douglas",
+      "5 games",
+      "43 rec yds/game"
+     ]
+    ],
+    "home": [
+     [
+      "Geno Smith",
+      "3 games",
+      "314 pass yds/game"
+     ],
+     [
+      "Braelon Allen",
+      "3 games",
+      "55 rush yds/game"
+     ],
+     [
+      "Garrett Wilson",
+      "3 games",
+      "63 rec yds/game"
+     ]
+    ]
+   }
+  },
+  {
+   "away": "CAR",
+   "home": "PIT",
+   "when": "Sunday 13:00",
+   "defense": {
+    "away": [
+     [
+      "Passing yards allowed to QBs",
+      "252.7/game",
+      5
+     ],
+     [
+      "Passing touchdowns allowed to QBs",
+      "1.5/game",
+      17
+     ],
+     [
+      "Rushing yards allowed to RBs",
+      "103.7/game",
+      11
+     ],
+     [
+      "Touchdowns allowed to RBs",
+      "1.5/game",
+      1
+     ],
+     [
+      "Targets allowed to WRs",
+      "21.2/game",
+      1
+     ],
+     [
+      "Catches allowed to WRs",
+      "13.8/game",
+      2
+     ],
+     [
+      "Receiving yards allowed to WRs",
+      "171.1/game",
+      3
+     ],
+     [
+      "Touchdowns allowed to WRs",
+      "0.9/game",
+      15
+     ],
+     [
+      "Receiving yards allowed to TEs",
+      "49.4/game",
+      18
+     ],
+     [
+      "Touchdowns allowed to TEs",
+      "0.4/game",
+      15
+     ]
+    ],
+    "home": [
+     [
+      "Passing yards allowed to QBs",
+      "232.1/game",
+      20
+     ],
+     [
+      "Passing touchdowns allowed to QBs",
+      "0.9/game",
+      30
+     ],
+     [
+      "Rushing yards allowed to RBs",
+      "73.6/game",
+      27
+     ],
+     [
+      "Touchdowns allowed to RBs",
+      "0.8/game",
+      20
+     ],
+     [
+      "Targets allowed to WRs",
+      "20.9/game",
+      2
+     ],
+     [
+      "Catches allowed to WRs",
+      "12.6/game",
+      7
+     ],
+     [
+      "Receiving yards allowed to WRs",
+      "147.1/game",
+      18
+     ],
+     [
+      "Touchdowns allowed to WRs",
+      "0.4/game",
+      31
+     ],
+     [
+      "Receiving yards allowed to TEs",
+      "43.6/game",
+      28
+     ],
+     [
+      "Touchdowns allowed to TEs",
+      "0.3/game",
+      19
+     ]
+    ]
+   },
+   "injuries": {
+    "away": [],
+    "home": []
+   },
+   "series": {
+    "summary": "No recent meetings",
+    "meetings": []
+   },
+   "history": {
+    "away": [],
+    "home": []
+   }
+  },
+  {
+   "away": "TEN",
+   "home": "LV",
+   "when": "Sunday 16:05",
+   "defense": {
+    "away": [
+     [
+      "Passing yards allowed to QBs",
+      "270.6/game",
+      1
+     ],
+     [
+      "Passing touchdowns allowed to QBs",
+      "1.4/game",
+      19
+     ],
+     [
+      "Rushing yards allowed to RBs",
+      "92.0/game",
+      19
+     ],
+     [
+      "Touchdowns allowed to RBs",
+      "1.0/game",
+      9
+     ],
+     [
+      "Targets allowed to WRs",
+      "20.1/game",
+      5
+     ],
+     [
+      "Catches allowed to WRs",
+      "14.3/game",
+      1
+     ],
+     [
+      "Receiving yards allowed to WRs",
+      "191.1/game",
+      1
+     ],
+     [
+      "Touchdowns allowed to WRs",
+      "0.9/game",
+      15
+     ],
+     [
+      "Receiving yards allowed to TEs",
+      "44.1/game",
+      27
+     ],
+     [
+      "Touchdowns allowed to TEs",
+      "0.4/game",
+      12
+     ]
+    ],
+    "home": [
+     [
+      "Passing yards allowed to QBs",
+      "255.1/game",
+      4
+     ],
+     [
+      "Passing touchdowns allowed to QBs",
+      "2.1/game",
+      1
+     ],
+     [
+      "Rushing yards allowed to RBs",
+      "114.3/game",
+      2
+     ],
+     [
+      "Touchdowns allowed to RBs",
+      "1.1/game",
+      7
+     ],
+     [
+      "Targets allowed to WRs",
+      "17.4/game",
+      19
+     ],
+     [
+      "Catches allowed to WRs",
+      "10.6/game",
+      18
+     ],
+     [
+      "Receiving yards allowed to WRs",
+      "167.4/game",
+      5
+     ],
+     [
+      "Touchdowns allowed to WRs",
+      "1.4/game",
+      1
+     ],
+     [
+      "Receiving yards allowed to TEs",
+      "56.5/game",
+      13
+     ],
+     [
+      "Touchdowns allowed to TEs",
+      "0.7/game",
+      4
+     ]
+    ]
+   },
+   "injuries": {
+    "away": [],
+    "home": []
+   },
+   "series": {
+    "summary": "TEN won 0 of the last 1",
+    "meetings": [
+     [
+      "2025, Week 6",
+      "LV 20, TEN 10"
+     ]
+    ]
+   },
+   "history": {
+    "away": [
+     [
+      "Cam Ward",
+      "1 games",
+      "222 pass yds/game"
+     ],
+     [
+      "Tony Pollard",
+      "1 games",
+      "34 rush yds/game"
+     ]
+    ],
+    "home": [
+     [
+      "Ashton Jeanty",
+      "1 games",
+      "75 rush yds/game"
+     ],
+     [
+      "Tre Tucker",
+      "1 games",
+      "70 rec yds/game"
+     ]
+    ]
+   }
+  },
+  {
+   "away": "SF",
+   "home": "KC",
+   "when": "Sunday 16:25",
+   "defense": {
+    "away": [
+     [
+      "Passing yards allowed to QBs",
+      "240.4/game",
+      15
+     ],
+     [
+      "Passing touchdowns allowed to QBs",
+      "1.6/game",
+      13
+     ],
+     [
+      "Rushing yards allowed to RBs",
+      "73.5/game",
+      28
+     ],
+     [
+      "Touchdowns allowed to RBs",
+      "0.4/game",
+      30
+     ],
+     [
+      "Targets allowed to WRs",
+      "19.8/game",
+      7
+     ],
+     [
+      "Catches allowed to WRs",
+      "12.1/game",
+      11
+     ],
+     [
+      "Receiving yards allowed to WRs",
+      "148.9/game",
+      16
+     ],
+     [
+      "Touchdowns allowed to WRs",
+      "1.0/game",
+      13
+     ],
+     [
+      "Receiving yards allowed to TEs",
+      "58.7/game",
+      11
+     ],
+     [
+      "Touchdowns allowed to TEs",
+      "0.4/game",
+      15
+     ]
+    ],
+    "home": [
+     [
+      "Passing yards allowed to QBs",
+      "206.0/game",
       30
      ],
      [
       "Passing touchdowns allowed to QBs",
-      "0.7/game",
-      32
+      "0.8/game",
+      31
      ],
      [
       "Rushing yards allowed to RBs",
-      "81.3/game",
-      25
+      "83.0/game",
+      24
      ],
      [
       "Touchdowns allowed to RBs",
@@ -83,17 +2049,17 @@
      ],
      [
       "Targets allowed to WRs",
-      "16.7/game",
-      23
+      "16.6/game",
+      24
      ],
      [
       "Catches allowed to WRs",
-      "9.0/game",
+      "9.1/game",
       32
      ],
      [
       "Receiving yards allowed to WRs",
-      "108.8/game",
+      "108.0/game",
       31
      ],
      [
@@ -103,94 +2069,326 @@
      ],
      [
       "Receiving yards allowed to TEs",
-      "60.8/game",
-      9
+      "64.6/game",
+      5
      ],
      [
       "Touchdowns allowed to TEs",
-      "0.5/game",
-      11
+      "0.6/game",
+      7
      ]
     ]
    },
    "injuries": {
-    "away": [
-     [
-      "Tommy DeVito",
-      "QB",
-      "Questionable",
-      "chest"
-     ],
-     [
-      "DeMario Douglas",
-      "WR",
-      "Questionable",
-      "ankle"
-     ],
-     [
-      "Drake Maye",
-      "QB",
-      "Out",
-      "fibula"
-     ],
-     [
-      "TreVeyon Henderson",
-      "RB",
-      "Questionable",
-      "illness"
-     ],
-     [
-      "Caleb Lomu",
-      "T",
-      "Out",
-      "knee"
-     ]
-    ],
-    "home": [
-     [
-      "L'Jarius Sneed",
-      "CB",
-      "Questionable",
-      "knee"
-     ],
-     [
-      "Jaylon Moore",
-      "T",
-      "Questionable",
-      "ankle"
-     ],
-     [
-      "Jeffrey Bassa",
-      "LB",
-      "Questionable",
-      "ankle"
-     ],
-     [
-      "Omarr Norman-Lott",
-      "DT",
-      "Questionable",
-      "knee"
-     ],
-     [
-      "Bryson Eason",
-      "DT",
-      "Questionable",
-      "illness"
-     ]
-    ]
+    "away": [],
+    "home": []
    },
    "series": {
-    "summary": "NE won 0 of the last 1",
+    "summary": "SF won 0 of the last 2",
     "meetings": [
      [
-      "2023, Week 15",
-      "NE 17, KC 27"
+      "2024, Week 7",
+      "SF 18, KC 28"
+     ],
+     [
+      "2023, Week 22",
+      "KC 25, SF 22"
      ]
     ]
    },
    "history": {
+    "away": [
+     [
+      "Brock Purdy",
+      "1 games",
+      "212 pass yds/game"
+     ]
+    ],
+    "home": [
+     [
+      "Patrick Mahomes",
+      "1 games",
+      "154 pass yds/game"
+     ],
+     [
+      "Kenneth Walker III",
+      "4 games",
+      "51 rush yds/game"
+     ]
+    ]
+   }
+  },
+  {
+   "away": "JAX",
+   "home": "DAL",
+   "when": "Sunday 20:20",
+   "defense": {
+    "away": [
+     [
+      "Passing yards allowed to QBs",
+      "232.2/game",
+      19
+     ],
+     [
+      "Passing touchdowns allowed to QBs",
+      "1.1/game",
+      26
+     ],
+     [
+      "Rushing yards allowed to RBs",
+      "62.7/game",
+      32
+     ],
+     [
+      "Touchdowns allowed to RBs",
+      "0.4/game",
+      31
+     ],
+     [
+      "Targets allowed to WRs",
+      "19.7/game",
+      8
+     ],
+     [
+      "Catches allowed to WRs",
+      "13.0/game",
+      4
+     ],
+     [
+      "Receiving yards allowed to WRs",
+      "169.7/game",
+      4
+     ],
+     [
+      "Touchdowns allowed to WRs",
+      "0.7/game",
+      25
+     ],
+     [
+      "Receiving yards allowed to TEs",
+      "33.6/game",
+      32
+     ],
+     [
+      "Touchdowns allowed to TEs",
+      "0.4/game",
+      15
+     ]
+    ],
+    "home": [
+     [
+      "Passing yards allowed to QBs",
+      "244.1/game",
+      9
+     ],
+     [
+      "Passing touchdowns allowed to QBs",
+      "1.9/game",
+      6
+     ],
+     [
+      "Rushing yards allowed to RBs",
+      "120.2/game",
+      1
+     ],
+     [
+      "Touchdowns allowed to RBs",
+      "1.4/game",
+      3
+     ],
+     [
+      "Targets allowed to WRs",
+      "17.6/game",
+      17
+     ],
+     [
+      "Catches allowed to WRs",
+      "11.8/game",
+      12
+     ],
+     [
+      "Receiving yards allowed to WRs",
+      "160.7/game",
+      8
+     ],
+     [
+      "Touchdowns allowed to WRs",
+      "1.1/game",
+      4
+     ],
+     [
+      "Receiving yards allowed to TEs",
+      "49.1/game",
+      19
+     ],
+     [
+      "Touchdowns allowed to TEs",
+      "0.3/game",
+      19
+     ]
+    ]
+   },
+   "injuries": {
     "away": [],
     "home": []
+   },
+   "series": {
+    "summary": "No recent meetings",
+    "meetings": []
+   },
+   "history": {
+    "away": [],
+    "home": []
+   }
+  },
+  {
+   "away": "NYG",
+   "home": "DET",
+   "when": "Monday 20:15",
+   "defense": {
+    "away": [
+     [
+      "Passing yards allowed to QBs",
+      "215.1/game",
+      27
+     ],
+     [
+      "Passing touchdowns allowed to QBs",
+      "1.9/game",
+      4
+     ],
+     [
+      "Rushing yards allowed to RBs",
+      "96.0/game",
+      16
+     ],
+     [
+      "Touchdowns allowed to RBs",
+      "0.9/game",
+      14
+     ],
+     [
+      "Targets allowed to WRs",
+      "17.6/game",
+      16
+     ],
+     [
+      "Catches allowed to WRs",
+      "10.1/game",
+      23
+     ],
+     [
+      "Receiving yards allowed to WRs",
+      "137.0/game",
+      26
+     ],
+     [
+      "Touchdowns allowed to WRs",
+      "1.2/game",
+      3
+     ],
+     [
+      "Receiving yards allowed to TEs",
+      "51.3/game",
+      15
+     ],
+     [
+      "Touchdowns allowed to TEs",
+      "0.4/game",
+      15
+     ]
+    ],
+    "home": [
+     [
+      "Passing yards allowed to QBs",
+      "260.3/game",
+      2
+     ],
+     [
+      "Passing touchdowns allowed to QBs",
+      "2.1/game",
+      3
+     ],
+     [
+      "Rushing yards allowed to RBs",
+      "68.6/game",
+      30
+     ],
+     [
+      "Touchdowns allowed to RBs",
+      "0.9/game",
+      14
+     ],
+     [
+      "Targets allowed to WRs",
+      "20.8/game",
+      3
+     ],
+     [
+      "Catches allowed to WRs",
+      "13.4/game",
+      3
+     ],
+     [
+      "Receiving yards allowed to WRs",
+      "152.4/game",
+      13
+     ],
+     [
+      "Touchdowns allowed to WRs",
+      "1.0/game",
+      13
+     ],
+     [
+      "Receiving yards allowed to TEs",
+      "69.6/game",
+      3
+     ],
+     [
+      "Touchdowns allowed to TEs",
+      "0.9/game",
+      1
+     ]
+    ]
+   },
+   "injuries": {
+    "away": [],
+    "home": []
+   },
+   "series": {
+    "summary": "NYG won 0 of the last 1",
+    "meetings": [
+     [
+      "2025, Week 12",
+      "DET 34, NYG 27"
+     ]
+    ]
+   },
+   "history": {
+    "away": [
+     [
+      "J.J. McCarthy",
+      "1 games",
+      "143 pass yds/game"
+     ]
+    ],
+    "home": [
+     [
+      "Jared Goff",
+      "1 games",
+      "279 pass yds/game"
+     ],
+     [
+      "Jahmyr Gibbs",
+      "1 games",
+      "219 rush yds/game"
+     ],
+     [
+      "Amon-Ra St. Brown",
+      "1 games",
+      "149 rec yds/game"
+     ]
+    ]
    }
   }
  ]
