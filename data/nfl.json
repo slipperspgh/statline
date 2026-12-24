@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:42+00:00",
+ "updated": "2026-12-24T18:20+00:00",
  "season": 2026,
  "week": 16,
  "games": [
@@ -114,8 +114,88 @@
     ]
    },
    "injuries": {
-    "away": [],
-    "home": []
+    "away": [
+     [
+      "Tommy Togiai",
+      "DT",
+      "Out",
+      "hip"
+     ],
+     [
+      "Ed Ingram",
+      "G",
+      "Out",
+      "ankle"
+     ],
+     [
+      "Henry To'oTo'o",
+      "LB",
+      "Out",
+      "hand"
+     ],
+     [
+      "Tank Dell",
+      "WR",
+      "Questionable",
+      "abdomen"
+     ],
+     [
+      "Marlin Klein",
+      "TE",
+      "Out",
+      "concussion"
+     ]
+    ],
+    "home": [
+     [
+      "Jonathan Jones",
+      "CB",
+      "Questionable",
+      "ankle"
+     ],
+     [
+      "Saquon Barkley",
+      "RB",
+      "Out",
+      "neck"
+     ],
+     [
+      "Riq Woolen",
+      "CB",
+      "Out",
+      "quadricep"
+     ],
+     [
+      "Jalen Carter",
+      "DT",
+      "Questionable",
+      "neck"
+     ],
+     [
+      "Byron Young",
+      "DT",
+      "Out",
+      "pectoral"
+     ],
+     [
+      "Kelee Ringo",
+      "CB",
+      "Questionable",
+      "hamstring"
+     ],
+     [
+      "Joe Milton III",
+      "QB",
+      "Out",
+      "ankle"
+     ],
+     [
+      "Will Shipley",
+      "RB",
+      "Out",
+      "abdomen"
+     ]
+    ]
    },
    "series": {
     "summary": "No recent meetings",
