@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T17:22+00:00",
+ "updated": "2026-12-27T17:49+00:00",
  "season": 2026,
  "week": 16,
  "games": [
@@ -47,7 +47,7 @@
      [
       "Touchdowns allowed to WRs",
       "0.9/game",
-      20
+      21
      ],
      [
       "Receiving yards allowed to TEs",
@@ -69,7 +69,7 @@
      [
       "Passing touchdowns allowed to QBs",
       "1.7/game",
-      9
+      10
      ],
      [
       "Rushing yards allowed to RBs",
@@ -99,7 +99,7 @@
      [
       "Touchdowns allowed to WRs",
       "0.9/game",
-      16
+      17
      ],
      [
       "Receiving yards allowed to TEs",
@@ -245,7 +245,7 @@
      [
       "Touchdowns allowed to RBs",
       "0.8/game",
-      20
+      21
      ],
      [
       "Targets allowed to WRs",
@@ -260,7 +260,7 @@
      [
       "Receiving yards allowed to WRs",
       "142.9/game",
-      23
+      22
      ],
      [
       "Touchdowns allowed to WRs",
@@ -327,7 +327,7 @@
      [
       "Touchdowns allowed to TEs",
       "0.6/game",
-      5
+      6
      ]
     ]
    },
@@ -338,12 +338,6 @@
       "T",
       "Questionable",
       "knee"
-     ],
-     [
-      "Quincy Williams",
-      "LB",
-      "Questionable",
-      "concussion"
      ],
      [
       "Tyson Campbell",
@@ -364,6 +358,12 @@
       "CB",
       "Questionable",
       "concussion"
+     ],
+     [
+      "Jaylinn Hawkins",
+      "S",
+      "Out",
+      "back"
      ],
      [
       "Kyle Hamilton",
@@ -453,195 +453,6 @@
    }
   },
   {
-   "away": "CIN",
-   "home": "IND",
-   "when": "Saturday 16:30",
-   "defense": {
-    "away": [
-     [
-      "Passing yards allowed to QBs",
-      "247.9/game",
-      7
-     ],
-     [
-      "Passing touchdowns allowed to QBs",
-      "1.4/game",
-      20
-     ],
-     [
-      "Rushing yards allowed to RBs",
-      "89.9/game",
-      20
-     ],
-     [
-      "Touchdowns allowed to RBs",
-      "0.7/game",
-      24
-     ],
-     [
-      "Targets allowed to WRs",
-      "16.9/game",
-      22
-     ],
-     [
-      "Catches allowed to WRs",
-      "10.3/game",
-      21
-     ],
-     [
-      "Receiving yards allowed to WRs",
-      "145.1/game",
-      21
-     ],
-     [
-      "Touchdowns allowed to WRs",
-      "1.1/game",
-      4
-     ],
-     [
-      "Receiving yards allowed to TEs",
-      "73.1/game",
-      1
-     ],
-     [
-      "Touchdowns allowed to TEs",
-      "0.3/game",
-      20
-     ]
-    ],
-    "home": [
-     [
-      "Passing yards allowed to QBs",
-      "227.2/game",
-      22
-     ],
-     [
-      "Passing touchdowns allowed to QBs",
-      "1.6/game",
-      14
-     ],
-     [
-      "Rushing yards allowed to RBs",
-      "106.6/game",
-      8
-     ],
-     [
-      "Touchdowns allowed to RBs",
-      "0.7/game",
-      24
-     ],
-     [
-      "Targets allowed to WRs",
-      "16.6/game",
-      23
-     ],
-     [
-      "Catches allowed to WRs",
-      "10.1/game",
-      22
-     ],
-     [
-      "Receiving yards allowed to WRs",
-      "148.1/game",
-      17
-     ],
-     [
-      "Touchdowns allowed to WRs",
-      "0.9/game",
-      20
-     ],
-     [
-      "Receiving yards allowed to TEs",
-      "46.4/game",
-      24
-     ],
-     [
-      "Touchdowns allowed to TEs",
-      "0.6/game",
-      5
-     ]
-    ]
-   },
-   "injuries": {
-    "away": [
-     [
-      "Jonathan Allen",
-      "DT",
-      "Questionable",
-      "not injury related - resting player"
-     ],
-     [
-      "Oren Burks",
-      "LB",
-      "Questionable",
-      "groin"
-     ],
-     [
-      "Kyle Dugger",
-      "S",
-      "Out",
-      "ankle"
-     ],
-     [
-      "Chase Brown",
-      "RB",
-      "Questionable",
-      "ankle"
-     ],
-     [
-      "Swayze Bozeman",
-      "LB",
-      "Out",
-      "neck"
-     ],
-     [
-      "Cedric Johnson",
-      "DE",
-      "Out",
-      "shoulder"
-     ],
-     [
-      "Colbie Young",
-      "WR",
-      "Questionable",
-      "ribs"
-     ]
-    ],
-    "home": [
-     [
-      "Justin Walley",
-      "CB",
-      "Out",
-      "concussion"
-     ]
-    ]
-   },
-   "series": {
-    "summary": "CIN won 1 of the last 1",
-    "meetings": [
-     [
-      "2023, Week 14",
-      "CIN 34, IND 14"
-     ]
-    ]
-   },
-   "history": {
-    "away": [],
-    "home": [
-     [
-      "Daniel Jones",
-      "1 games",
-      "205 pass yds/game"
-     ],
-     [
-      "Josh Downs",
-      "1 games",
-      "17 rec yds/game"
-     ]
-    ]
-   }
-  },
-  {
    "away": "LAC",
    "home": "MIA",
    "when": "Sunday 13:00",
@@ -655,7 +466,7 @@
      [
       "Passing touchdowns allowed to QBs",
       "1.6/game",
-      11
+      12
      ],
      [
       "Rushing yards allowed to RBs",
@@ -670,7 +481,7 @@
      [
       "Targets allowed to WRs",
       "16.2/game",
-      29
+      27
      ],
      [
       "Catches allowed to WRs",
@@ -680,12 +491,12 @@
      [
       "Receiving yards allowed to WRs",
       "146.9/game",
-      19
+      18
      ],
      [
       "Touchdowns allowed to WRs",
       "1.1/game",
-      8
+      7
      ],
      [
       "Receiving yards allowed to TEs",
@@ -702,17 +513,17 @@
      [
       "Passing yards allowed to QBs",
       "225.8/game",
-      23
+      22
      ],
      [
       "Passing touchdowns allowed to QBs",
       "1.9/game",
-      6
+      5
      ],
      [
       "Rushing yards allowed to RBs",
       "107.0/game",
-      7
+      8
      ],
      [
       "Touchdowns allowed to RBs",
@@ -732,12 +543,12 @@
      [
       "Receiving yards allowed to WRs",
       "142.9/game",
-      23
+      22
      ],
      [
       "Touchdowns allowed to WRs",
       "0.9/game",
-      16
+      17
      ],
      [
       "Receiving yards allowed to TEs",
@@ -859,205 +670,6 @@
    }
   },
   {
-   "away": "WAS",
-   "home": "MIN",
-   "when": "Saturday 20:00",
-   "defense": {
-    "away": [
-     [
-      "Passing yards allowed to QBs",
-      "259.9/game",
-      3
-     ],
-     [
-      "Passing touchdowns allowed to QBs",
-      "1.9/game",
-      4
-     ],
-     [
-      "Rushing yards allowed to RBs",
-      "83.4/game",
-      22
-     ],
-     [
-      "Touchdowns allowed to RBs",
-      "0.6/game",
-      26
-     ],
-     [
-      "Targets allowed to WRs",
-      "19.3/game",
-      9
-     ],
-     [
-      "Catches allowed to WRs",
-      "12.7/game",
-      6
-     ],
-     [
-      "Receiving yards allowed to WRs",
-      "152.8/game",
-      12
-     ],
-     [
-      "Touchdowns allowed to WRs",
-      "1.1/game",
-      8
-     ],
-     [
-      "Receiving yards allowed to TEs",
-      "71.1/game",
-      2
-     ],
-     [
-      "Touchdowns allowed to TEs",
-      "0.8/game",
-      3
-     ]
-    ],
-    "home": [
-     [
-      "Passing yards allowed to QBs",
-      "195.6/game",
-      31
-     ],
-     [
-      "Passing touchdowns allowed to QBs",
-      "0.8/game",
-      31
-     ],
-     [
-      "Rushing yards allowed to RBs",
-      "97.3/game",
-      14
-     ],
-     [
-      "Touchdowns allowed to RBs",
-      "0.6/game",
-      26
-     ],
-     [
-      "Targets allowed to WRs",
-      "16.5/game",
-      25
-     ],
-     [
-      "Catches allowed to WRs",
-      "9.9/game",
-      27
-     ],
-     [
-      "Receiving yards allowed to WRs",
-      "127.2/game",
-      27
-     ],
-     [
-      "Touchdowns allowed to WRs",
-      "0.5/game",
-      29
-     ],
-     [
-      "Receiving yards allowed to TEs",
-      "45.3/game",
-      25
-     ],
-     [
-      "Touchdowns allowed to TEs",
-      "0.3/game",
-      20
-     ]
-    ]
-   },
-   "injuries": {
-    "away": [
-     [
-      "Frankie Luvu",
-      "LB",
-      "Questionable",
-      "ankle"
-     ],
-     [
-      "Charles Omenihu",
-      "DE",
-      "Out",
-      "calf"
-     ],
-     [
-      "Treylon Burks",
-      "WR",
-      "Out",
-      "quadricep"
-     ],
-     [
-      "Quan Martin",
-      "S",
-      "Out",
-      "groin"
-     ]
-    ],
-    "home": [
-     [
-      "Kyle Van Noy",
-      "LB",
-      "Out",
-      "hamstring"
-     ],
-     [
-      "Josh Oliver",
-      "TE",
-      "Out",
-      "biceps"
-     ],
-     [
-      "James Pierre",
-      "CB",
-      "Questionable",
-      "concussion"
-     ]
-    ]
-   },
-   "series": {
-    "summary": "WAS won 0 of the last 1",
-    "meetings": [
-     [
-      "2025, Week 14",
-      "MIN 31, WAS 0"
-     ]
-    ]
-   },
-   "history": {
-    "away": [
-     [
-      "Jayden Daniels",
-      "1 games",
-      "78 pass yds/game"
-     ],
-     [
-      "Jacory Croskey-Merritt",
-      "1 games",
-      "32 rush yds/game"
-     ],
-     [
-      "Stefon Diggs",
-      "1 games",
-      "94 rec yds/game"
-     ]
-    ],
-    "home": [
-     [
-      "Aaron Jones",
-      "1 games",
-      "76 rush yds/game"
-     ],
-     [
-      "Justin Jefferson",
-      "1 games",
-      "11 rec yds/game"
-     ]
-    ]
-   }
-  },
-  {
    "away": "ARI",
    "home": "NO",
    "when": "Sunday 13:00",
@@ -1076,7 +688,7 @@
      [
       "Rushing yards allowed to RBs",
       "109.5/game",
-      6
+      7
      ],
      [
       "Touchdowns allowed to RBs",
@@ -1091,12 +703,12 @@
      [
       "Catches allowed to WRs",
       "10.0/game",
-      25
+      24
      ],
      [
       "Receiving yards allowed to WRs",
       "146.6/game",
-      20
+      19
      ],
      [
       "Touchdowns allowed to WRs",
@@ -1123,7 +735,7 @@
      [
       "Passing touchdowns allowed to QBs",
       "1.6/game",
-      11
+      12
      ],
      [
       "Rushing yards allowed to RBs",
@@ -1138,22 +750,22 @@
      [
       "Targets allowed to WRs",
       "16.5/game",
-      25
+      24
      ],
      [
       "Catches allowed to WRs",
       "10.0/game",
-      25
+      24
      ],
      [
       "Receiving yards allowed to WRs",
       "144.1/game",
-      22
+      20
      ],
      [
       "Touchdowns allowed to WRs",
       "0.9/game",
-      20
+      21
      ],
      [
       "Receiving yards allowed to TEs",
@@ -1212,6 +824,12 @@
       "CB",
       "Out",
       "shin"
+     ],
+     [
+      "Vernon Broughton",
+      "DT",
+      "Questionable",
+      "illness"
      ],
      [
       "Tyler Shough",
@@ -1329,7 +947,7 @@
      [
       "Passing touchdowns allowed to QBs",
       "1.6/game",
-      11
+      12
      ],
      [
       "Rushing yards allowed to RBs",
@@ -1344,7 +962,7 @@
      [
       "Targets allowed to WRs",
       "16.5/game",
-      25
+      24
      ],
      [
       "Catches allowed to WRs",
@@ -1359,7 +977,7 @@
      [
       "Touchdowns allowed to WRs",
       "1.1/game",
-      8
+      7
      ],
      [
       "Receiving yards allowed to TEs",
@@ -1369,7 +987,7 @@
      [
       "Touchdowns allowed to TEs",
       "0.3/game",
-      20
+      21
      ]
     ]
    },
@@ -1394,6 +1012,12 @@
       "chest"
      ],
      [
+      "Christian Gonzalez",
+      "CB",
+      "Questionable",
+      "illness"
+     ],
+     [
       "Drake Maye",
       "QB",
       "Out",
@@ -1410,7 +1034,7 @@
      [
       "Dylan Parham",
       "G",
-      "Questionable",
+      "Doubtful",
       "knee"
      ],
      [
@@ -1537,7 +1161,7 @@
      [
       "Touchdowns allowed to WRs",
       "0.9/game",
-      16
+      17
      ],
      [
       "Receiving yards allowed to TEs",
@@ -1569,7 +1193,7 @@
      [
       "Touchdowns allowed to RBs",
       "0.8/game",
-      20
+      21
      ],
      [
       "Targets allowed to WRs",
@@ -1584,7 +1208,7 @@
      [
       "Receiving yards allowed to WRs",
       "147.1/game",
-      18
+      17
      ],
      [
       "Touchdowns allowed to WRs",
@@ -1599,7 +1223,7 @@
      [
       "Touchdowns allowed to TEs",
       "0.3/game",
-      20
+      21
      ]
     ]
    },
@@ -1638,12 +1262,6 @@
     ],
     "home": [
      [
-      "Chris Boswell",
-      "K",
-      "Questionable",
-      "back"
-     ],
-     [
       "Mason Rudolph",
       "QB",
       "Out",
@@ -1658,14 +1276,8 @@
      [
       "Pat Freiermuth",
       "TE",
-      "Questionable",
+      "Out",
       "knee"
-     ],
-     [
-      "Nick Herbig",
-      "LB",
-      "Questionable",
-      "ribs"
      ],
      [
       "Mason McCormick",
@@ -1734,7 +1346,7 @@
      [
       "Touchdowns allowed to WRs",
       "0.9/game",
-      16
+      17
      ],
      [
       "Receiving yards allowed to TEs",
@@ -1904,7 +1516,7 @@
      [
       "Passing touchdowns allowed to QBs",
       "1.6/game",
-      14
+      15
      ],
      [
       "Rushing yards allowed to RBs",
@@ -1934,7 +1546,7 @@
      [
       "Touchdowns allowed to WRs",
       "1.0/game",
-      13
+      12
      ],
      [
       "Receiving yards allowed to TEs",
@@ -1956,7 +1568,7 @@
      [
       "Passing touchdowns allowed to QBs",
       "0.8/game",
-      31
+      32
      ],
      [
       "Rushing yards allowed to RBs",
@@ -1971,7 +1583,7 @@
      [
       "Targets allowed to WRs",
       "16.6/game",
-      24
+      23
      ],
      [
       "Catches allowed to WRs",
@@ -2161,7 +1773,7 @@
      [
       "Passing touchdowns allowed to QBs",
       "1.9/game",
-      6
+      5
      ],
      [
       "Rushing yards allowed to RBs",
@@ -2201,7 +1813,7 @@
      [
       "Touchdowns allowed to TEs",
       "0.3/game",
-      20
+      21
      ]
     ]
    },
@@ -2353,12 +1965,12 @@
      [
       "Receiving yards allowed to WRs",
       "152.4/game",
-      13
+      12
      ],
      [
       "Touchdowns allowed to WRs",
       "1.0/game",
-      13
+      12
      ],
      [
       "Receiving yards allowed to TEs",
@@ -2373,8 +1985,82 @@
     ]
    },
    "injuries": {
-    "away": [],
-    "home": []
+    "away": [
+     [
+      "Jon Runyan",
+      "G",
+      "Out",
+      "knee"
+     ],
+     [
+      "Darnell Mooney",
+      "WR",
+      "Out",
+      "knee"
+     ],
+     [
+      "Paulson Adebo",
+      "CB",
+      "Out",
+      "shoulder"
+     ],
+     [
+      "Deonte Banks",
+      "CB",
+      "Out",
+      "concussion"
+     ]
+    ],
+    "home": [
+     [
+      "Amon-Ra St. Brown",
+      "WR",
+      "Questionable",
+      "ribs"
+     ],
+     [
+      "Isiah Pacheco",
+      "RB",
+      "Questionable",
+      "ankle"
+     ],
+     [
+      "Devin Cochran",
+      "T",
+      "Questionable",
+      "knee"
+     ],
+     [
+      "Trevor Nowaske",
+      "LB",
+      "Questionable",
+      "illness"
+     ],
+     [
+      "Tyler Lacy",
+      "DE",
+      "Questionable",
+      "shoulder"
+     ],
+     [
+      "Giovanni Manu",
+      "T",
+      "Out",
+      "achilles"
+     ],
+     [
+      "Thomas Harper",
+      "S",
+      "Out",
+      "ankle"
+     ],
+     [
+      "Blake Miller",
+      "T",
+      "Out",
+      "knee"
+     ]
+    ]
    },
    "series": {
     "summary": "NYG won 0 of the last 1",
